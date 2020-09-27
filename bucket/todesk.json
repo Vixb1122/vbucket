@@ -14,7 +14,8 @@
     ],
     "persist": [
         "config.ini",
-        "userInfo.json"
+        "userInfo.json",
+        "Logs"
     ],
     "shortcuts": [
         [
