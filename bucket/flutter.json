@@ -3,7 +3,10 @@
     "description": "Google’s mobile app SDK for crafting high-quality native interfaces on iOS and Android",
     "homepage": "https://flutter.dev",
     "license": "BSD-3-Clause",
-    "depends": "git",
+    "depends": [
+        "android-sdk",
+        "java/adopt8-hotspot"
+    ],
     "suggest": {
         "Visual Studio Code with Flutter Extension": [
             "vscode",
