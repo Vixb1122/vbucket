@@ -17,7 +17,8 @@
         "bin\\ffprobe.exe"
     ],
     "checkver": {
-        "github": "https://github.com/FFmpeg/FFmpeg"
+        "url":"https://www.gyan.dev/ffmpeg/builds",
+        "regex":"<code>([\\d.]+)</code>"
     },
     "autoupdate": {
         "architecture": {
