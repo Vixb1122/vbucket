@@ -14,7 +14,7 @@
         ]
     ],
     "checkver": {
-        "regex": "ver_size.*([\\d.]+)</span>"
+        "regex": "(?i)ver_size.*V *([\\d.]+)</span>"
     },
     "autoupdate": {
         "url": "https://cdn.iobit.com/dl/unlocker-setup.exe"
