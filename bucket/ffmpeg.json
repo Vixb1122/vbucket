@@ -18,7 +18,7 @@
     ],
     "checkver": {
         "url":"https://www.gyan.dev/ffmpeg/builds",
-        "regex":"<code>([\\d.]+)</code>"
+        "regex":"release-version\">([\\d.]+).*</code>"
     },
     "autoupdate": {
         "architecture": {
