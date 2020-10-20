@@ -5,7 +5,7 @@
     "license": "Unknown",
     "url": "https://update.todesk.com/setup_20201019a.exe#/dl.7z",
     "hash": "f14f87414c384f3134c0403d4fb30abe4d3796d3894076f812c76d386f999258",
-    "post_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\uninstall.exe.nsis\", \"$dir\\todeskupd.exe\" -Force -Recurse",
+    "post_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\uninstall.exe\", \"$dir\\todeskupd.exe\" -Force -Recurse",
     "bin": "ToDesk.exe",
     "pre_install": [
         "@('config.ini', 'userInfo.json') | ForEach-Object {",
