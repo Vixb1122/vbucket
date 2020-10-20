@@ -1,10 +1,10 @@
 {
-    "version": "1.3.1014a",
+    "version": "1.3.1019a",
     "description": "ToDesk is a safe, practical and smooth remote assistance software, you can easily achieve remote control, file transfer and a series of operations, which greatly enhance the efficiency of the user's working life.",
     "homepage": "https://www.todesk.com/index.html",
     "license": "Unknown",
-    "url": "https://update.todesk.com/setup_20201014a.exe#/dl.7z",
-    "hash": "00796dc9fffcb16b35e5ca45f0795ccded6ccc47dde0eaf6260359b9169f0b45",
+    "url": "https://update.todesk.com/setup_20201019a.exe#/dl.7z",
+    "hash": "f14f87414c384f3134c0403d4fb30abe4d3796d3894076f812c76d386f999258",
     "post_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\uninstall.exe.nsis\", \"$dir\\todeskupd.exe\" -Force -Recurse",
     "bin": "ToDesk.exe",
     "pre_install": [
