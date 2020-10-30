@@ -1,14 +1,13 @@
-
 {
-    "version": "4.3.1",
+    "version": "4.3.1-2020-10-01",
     "description": "A complete, cross-platform solution to record, convert and stream audio and video.",
     "homepage": "https://ffmpeg.org",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://www.gyan.dev/ffmpeg/builds/ffmpeg-release-essentials.zip",
-            "hash": "6f416cc8083c57b9d40c533ec9f235b114f9169772e265a70a680634a75575ab",
-            "extract_dir": "ffmpeg-4.3.1-essentials_build"
+            "url": "https://www.gyan.dev/ffmpeg/builds/ffmpeg-release-essentials.7z",
+            "hash": "f2a2b87d8a6f715666941dbd4404a4f0523e3389bff5e0ab3f73821010c0ee0d",
+            "extract_dir": "ffmpeg-4.3.1-2020-10-01-essentials_build"
         }
     },
     "bin": [
@@ -17,13 +16,13 @@
         "bin\\ffprobe.exe"
     ],
     "checkver": {
-        "url":"https://www.gyan.dev/ffmpeg/builds",
-        "regex":"release-version\">([\\d.]+).*</code>"
+        "url": "https://www.gyan.dev/ffmpeg/builds/release-version",
+        "regex": "([\\d.-]+)"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://www.gyan.dev/ffmpeg/builds/ffmpeg-release-essentials.zip",
+                "url": "https://www.gyan.dev/ffmpeg/builds/ffmpeg-release-essentials.7z",
                 "extract_dir": "ffmpeg-$version-essentials_build"
             }
         }
