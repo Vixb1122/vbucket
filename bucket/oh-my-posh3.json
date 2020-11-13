@@ -9,7 +9,7 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/Vixb1122/oh-my-posh3-7z/releases/download/v3.34.0/posh-windows-wsl-amd64.7z",
-            "hash": "cc984bea994ca69b669570b25cf8aed7f5bca0eb5936c89619f7b1a488988c2d"
+            "hash": "e8b5451082b26c8482084d258ebe4e7480d56f87c57b6a43ea7c885fab57ef92"
         }
     },
     "bin": [
