@@ -1,5 +1,5 @@
 {
-    "version": "3.33.2",
+    "version": "3.34.0",
     "description": "A prompt theme engine for any shell",
     "homepage": "https://ohmyposh.dev",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Vixb1122/oh-my-posh3/releases/download/v3.33.2/posh-windows-wsl-amd64.7z",
-            "hash": "7cb020fde1baaa0b265c20499c582c4738407bb5aa888738b44213d726f04a47"
+            "url": "https://github.com/Vixb1122/oh-my-posh3-7z/releases/download/v3.34.0/posh-windows-wsl-amd64.7z",
+            "hash": "cc984bea994ca69b669570b25cf8aed7f5bca0eb5936c89619f7b1a488988c2d"
         }
     },
     "bin": [
@@ -17,7 +17,7 @@
         "oh-my-posh.exe"
     ],
     "checkver": {
-        "github": "https://github.com/Vixb1122/oh-my-posh3"
+        "github": "https://github.com/Vixb1122/oh-my-posh3-7z"
     },
     "post_install": [
         "$logo = @'",
@@ -38,7 +38,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/Vixb1122/oh-my-posh3/releases/download/v$version/posh-windows-wsl-amd64.7z",
+                "url": "https://github.com/Vixb1122/oh-my-posh3-7z/releases/download/v$version/posh-windows-wsl-amd64.7z",
                 "hash": {
                     "url": "$url.sha256"
                 }
