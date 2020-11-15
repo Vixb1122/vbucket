@@ -1,5 +1,5 @@
 {
-    "version": "3.34.0",
+    "version": "3.36.0",
     "description": "A prompt theme engine for any shell",
     "homepage": "https://ohmyposh.dev",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Vixb1122/oh-my-posh3-7z/releases/download/v3.34.0/posh-windows-wsl-amd64.7z",
-            "hash": "e8b5451082b26c8482084d258ebe4e7480d56f87c57b6a43ea7c885fab57ef92"
+            "url": "https://github.com/Vixb1122/oh-my-posh3-7z/releases/download/v3.36.0/posh-windows-wsl-amd64.7z",
+            "hash": "4316cb0400d8d40c83e6d213424175bb4f603c03f91e6f80e94e8aa2d53edce0"
         }
     },
     "bin": [
