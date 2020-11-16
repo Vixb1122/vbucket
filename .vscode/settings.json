@@ -1,7 +1,7 @@
 {
     "json.schemas": [
         {
-            "url": "https://raw.githubusercontent.com/lukesampson/scoop/master/schema.json",
+            "url": "https://cdn.jsdelivr.net/gh/lukesampson/scoop@master/schema.json",
             "fileMatch": [
                 ".vscode/Template.jsonc",
                 "bucket/*.json",
@@ -15,7 +15,7 @@
     "yaml.validate": true,
     "yaml.schemas": {
         "http://json.schemastore.org/appveyor": "appveyor.yml",
-        "https://raw.githubusercontent.com/lukesampson/scoop/master/schema.json": [
+        "https://cdn.jsdelivr.net/gh/lukesampson/scoop@master/schema.json": [
             "bucket/*.yml",
         ],
     },
