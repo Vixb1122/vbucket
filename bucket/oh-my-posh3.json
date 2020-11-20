@@ -8,17 +8,29 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Vixb1122/oh-my-posh3-7z/releases/download/v3.40.0/posh-windows-wsl-amd64.7z",
-            "hash": "dedddeadbd52c5a0937f2fed102b4a3ec3f73c56bfd4de825617e7cbcbc3b65f"
+            "url": "https://github.com/JanDeDobbeleer/oh-my-posh3/releases/download/v3.40.0/posh-windows-amd64.exe#/oh-my-posh.exe",
+            "hash": "5655541118b535ad8f518c83be53e87c010b4647d528375fa6d9ef125f9ba833"
         }
     },
     "bin": [
-        "oh-my-posh-wsl",
-        "oh-my-posh.exe"
+        "oh-my-posh.exe",
+        [
+            "oh-my-posh.exe",
+            "omp"
+        ]
     ],
     "checkver": {
-        "github": "https://github.com/Vixb1122/oh-my-posh3-7z"
+        "github": "https://github.com/JanDeDobbeleer/oh-my-posh3"
     },
+    "persist": "themes",
+    "pre_install": [
+        "if(!(Test-Path \"$persist_dir\\themes\\*.json\")){",
+        "New-Item -Path \"$persist_dir\\themes\" -ItemType Directory -Force | Out-Null",
+        "Invoke-Webrequest https://github.com/JanDeDobbeleer/oh-my-posh3/releases/latest/download/themes.zip -OutFile \"$persist_dir\\themes\\themes.zip\"",
+        "Expand-Archive \"$persist_dir\\themes\\themes.zip\" -DestinationPath \"$persist_dir\\themes\" -Force",
+        "Remove-Item \"$persist_dir\\themes\\themes.zip\"",
+        "}"
+    ],
     "post_install": [
         "$logo = @'",
         "   __  _____ _      ___  ___       ______         _      __",
@@ -38,9 +50,10 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/Vixb1122/oh-my-posh3-7z/releases/download/v$version/posh-windows-wsl-amd64.7z",
+                "url": "https://github.com/JanDeDobbeleer/oh-my-posh3/releases/download/v$version/posh-windows-amd64.exe#/oh-my-posh.exe",
                 "hash": {
-                    "url": "$url.sha256"
+                    "url": "$url.sha256",
+                    "find": "([a-fA-F0-9]{64})"
                 }
             }
         }
