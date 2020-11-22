@@ -42,11 +42,9 @@
         "                             __/ |",
         "                            |___/",
         "'@",
-        "Write-Host $logo",
-        "Write-Host ''",
-        "Write-Host 'Thanks for installing Oh my Posh.'",
-        "Write-Host 'Have a look at https://ohmyposh.dev/docs/installation for detailed instructions for your shell.'"
+        "Write-Host $logo"
     ],
+    "notes": "Refer to 'https://ohmyposh.dev/docs/installation#4-replace-your-existing-prompt' for shell specific configurations.",
     "autoupdate": {
         "architecture": {
             "64bit": {
