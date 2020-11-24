@@ -1,10 +1,10 @@
 {
-    "version": "1.3.1026a",
+    "version": "2.0.0.0",
     "description": "ToDesk is a safe, practical and smooth remote assistance software, you can easily achieve remote control, file transfer and a series of operations, which greatly enhance the efficiency of the user's working life.",
     "homepage": "https://www.todesk.com/index.html",
     "license": "Unknown",
-    "url": "https://update.todesk.com/setup_20201026a.exe#/dl.7z",
-    "hash": "34f99606055be5bde6de395056ef5093e28626a32a1b4afdda91ea8386db25f7",
+    "url": "https://update.todesk.com/setup_2.0.0.0.exe#/dl.7z",
+    "hash": "e4249e9c0596a18198f0a2e9d5de8d2d39d9a36d74134264e973d38d4df6f694",
     "post_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\uninstall.exe\", \"$dir\\todeskupd.exe\" -Force -Recurse",
     "bin": "ToDesk.exe",
     "pre_install": "if(!(Test-Path \"$persist_dir\\config.ini\")) { New-Item \"$dir\\config.ini\" -Type File | Out-Null }",
@@ -20,10 +20,9 @@
     ],
     "checkver": {
         "url": "https://www.todesk.com/download.html",
-        "regex": "(?s):(\\d+)\\.(\\d+)\\.(?<code>\\d+[a-z]?)\\s*.*?</p>[\\s\\S]*?(?<year>\\d+)-",
-        "replace": "${1}.${2}.${code}"
+        "regex": "当前版本:([\\d.]+)"
     },
     "autoupdate": {
-        "url": "https://update.todesk.com/setup_$matchYear$matchCode.exe#/dl.7z"
+        "url": "https://update.todesk.com/setup_$version.exe#/dl.7z"
     }
 }
