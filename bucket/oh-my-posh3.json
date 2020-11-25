@@ -8,8 +8,14 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/JanDeDobbeleer/oh-my-posh3/releases/download/v3.44.1/posh-windows-amd64.exe#/oh-my-posh.exe",
-            "hash": "301f7d9f010e8eb087493dd29e6f16b8c6aaa746ae8d1bb55036f20b22e71e4d"
+            "url": [
+                "https://github.com/JanDeDobbeleer/oh-my-posh3/releases/download/v3.44.1/posh-windows-amd64.exe#/oh-my-posh.exe",
+                "https://gitee.com/vixb/scoop-vself/raw/master/scripts/oh-my-posh.ps1"
+            ],
+            "hash": [
+                "301f7d9f010e8eb087493dd29e6f16b8c6aaa746ae8d1bb55036f20b22e71e4d",
+                "cef8c95945b1f7d8ab04c7ef0b1f6d72988a6d22569099543aed77ad8abee9fd"
+            ]
         }
     },
     "bin": [
@@ -19,31 +25,39 @@
             "omp"
         ]
     ],
+    "env_set": {
+        "OMP_THEME_PATH": "$persist_dir\\themes",
+        "OMP_THEME_NAME": "$env:OMP_THEME_NAME"
+    },
     "checkver": {
         "github": "https://github.com/JanDeDobbeleer/oh-my-posh3"
     },
-    "persist": "themes",
+    "persist": [
+        "themes",
+        "oh-my-posh.ps1",
+        "theme.ini"
+    ],
     "pre_install": [
-        "if(!(Test-Path \"$persist_dir\\themes\\*.json\")){",
-        "New-Item -Path \"$persist_dir\\themes\" -ItemType Directory -Force | Out-Null",
-        "Invoke-Webrequest https://github.com/JanDeDobbeleer/oh-my-posh3/releases/latest/download/themes.zip -OutFile \"$persist_dir\\themes\\themes.zip\"",
-        "Expand-Archive \"$persist_dir\\themes\\themes.zip\" -DestinationPath \"$persist_dir\\themes\" -Force",
-        "Remove-Item \"$persist_dir\\themes\\themes.zip\"",
+        "if (!(Test-Path \"$persist_dir\\themes\\*.json\")) {",
+        "   New-Item -Path \"$persist_dir\\themes\" -ItemType Directory -Force | Out-Null",
+        "   Invoke-Webrequest https://github.com/JanDeDobbeleer/oh-my-posh3/releases/latest/download/themes.zip -OutFile \"$persist_dir\\themes\\themes.zip\"",
+        "   Expand-Archive \"$persist_dir\\themes\\themes.zip\" -DestinationPath \"$persist_dir\\themes\" -Force",
+        "   Remove-Item \"$persist_dir\\themes\\themes.zip\"",
+        "}",
+        "if (!(Test-Path \"$persist_dir\\theme.ini\")) {",
+        "   $env:OMP_THEME_NAME='jandedobbeleer'",
+        "   New-Item \"$dir\\theme.ini\" -Type File -Value $env:OMP_THEME_NAME | Out-Null ",
+        "} else {",
+        "   $env:OMP_THEME_NAME= Get-Content \"$persist_dir\\theme.ini\" -Raw",
         "}"
     ],
-    "post_install": [
-        "$logo = @'",
-        "   __  _____ _      ___  ___       ______         _      __",
-        "  / / |  _  | |     |  \\/  |       | ___ \\       | |     \\ \\",
-        " / /  | | | | |__   | .  . |_   _  | |_/ /__  ___| |__    \\ \\",
-        "< <   | | | | '_ \\  | |\\/| | | | | |  __/ _ \\/ __| '_ \\    > >",
-        " \\ \\  \\ \\_/ / | | | | |  | | |_| | | | | (_) \\__ \\ | | |  / /",
-        "  \\_\\  \\___/|_| |_| \\_|  |_/\\__, | \\_|  \\___/|___/_| |_| /_/",
-        "                             __/ |",
-        "                            |___/",
-        "'@",
-        "Write-Host $logo"
-    ],
+    "uninstaller": {
+        "script": [
+            "if (!$purge) {",
+            "   \"$env:OMP_THEME_NAME\" | Set-Content \"$persist_dir\\theme.ini\" -NoNewLine",
+            "}"
+        ]
+    },
     "notes": "Refer to 'https://ohmyposh.dev/docs/installation#4-replace-your-existing-prompt' for shell specific configurations.",
     "autoupdate": {
         "architecture": {
