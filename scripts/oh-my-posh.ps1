@@ -4,7 +4,7 @@
     $errorCode = 0
     if ($lastCommandSuccess -eq $false) {
         #native app exit code
-        if ($realLASTEXITCODE -ne 0) {
+        if ($realLASTEXITCODE -is [int]) {
             $errorCode = $realLASTEXITCODE
         }
         else {
