@@ -34,7 +34,6 @@
     },
     "persist": [
         "themes",
-        "oh-my-posh.ps1",
         "theme.ini"
     ],
     "pre_install": [
