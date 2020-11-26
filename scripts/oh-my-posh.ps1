@@ -14,7 +14,8 @@
     $startInfo = New-Object System.Diagnostics.ProcessStartInfo
     $startInfo.FileName = "oh-my-posh.exe"
     $cleanPWD = $PWD.ProviderPath.TrimEnd("\")
-    $startInfo.Arguments = "-config=""$env:OMP_THEME_PATH\$env:OMP_THEME_NAME.json"" -error=$errorCode -pwd=""$cleanPWD"""
+    $themeName = [environment]::GetEnvironmentvariable("OMP_THEME_NAME", "User")
+    $startInfo.Arguments = "-config=""$env:OMP_THEME_PATH\$themeName.json"" -error=$errorCode -pwd=""$cleanPWD"""
     $startInfo.Environment["TERM"] = "xterm-256color"
     $startInfo.CreateNoWindow = $true
     $startInfo.StandardOutputEncoding = [System.Text.Encoding]::UTF8
