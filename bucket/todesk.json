@@ -1,10 +1,10 @@
 {
-    "version": "2.0.0.0",
+    "version": "2.0.0.1",
     "description": "ToDesk is a safe, practical and smooth remote assistance software, you can easily achieve remote control, file transfer and a series of operations, which greatly enhance the efficiency of the user's working life.",
     "homepage": "https://www.todesk.com/index.html",
     "license": "Unknown",
-    "url": "https://update.todesk.com/setup_2.0.0.0.exe#/dl.7z",
-    "hash": "e4249e9c0596a18198f0a2e9d5de8d2d39d9a36d74134264e973d38d4df6f694",
+    "url": "https://update.todesk.com/setup_2.0.0.1.exe#/dl.7z",
+    "hash": "d9d7c43c13d72f29f60604181b35681726ce7d02e89281312ac147295d2f6f26",
     "post_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\uninstall.exe\", \"$dir\\todeskupd.exe\" -Force -Recurse",
     "bin": "ToDesk.exe",
     "pre_install": "if(!(Test-Path \"$persist_dir\\config.ini\")) { New-Item \"$dir\\config.ini\" -Type File | Out-Null }",
