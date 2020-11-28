@@ -1,5 +1,5 @@
 {
-    "version": "3.46.0",
+    "version": "3.46.1",
     "description": "A prompt theme engine for any shell",
     "homepage": "https://ohmyposh.dev",
     "license": {
@@ -9,12 +9,12 @@
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/JanDeDobbeleer/oh-my-posh3/releases/download/v3.46.0/posh-windows-amd64.exe#/oh-my-posh.exe",
+                "https://github.com/JanDeDobbeleer/oh-my-posh3/releases/download/v3.46.1/posh-windows-amd64.exe#/oh-my-posh.exe",
                 "https://gitee.com/vixb/scoop-vself/raw/master/scripts/oh-my-posh.ps1"
             ],
             "hash": [
-                "1899354f48d3aa44b519bc96d4bea0998d700e5d08a0b196c042f064d3150121",
-                "766f18df67cffa2d3af9dbc1a7427b8d153d647cfe2eab242ae14a04188c8e6d"
+                "37560a07e8b553ef14fad216906082dcdb6d2bab1177c9041b055b20e58b884e",
+                "676e1536245ccac5a2b16af8b92ce803dd1740e6b306a48d20fcda477516e333"
             ]
         }
     },
@@ -37,8 +37,9 @@
         "theme.ini"
     ],
     "pre_install": [
-        "if (!(Test-Path \"$persist_dir\\themes\\*.json\")) {",
+        "if (!(Test-Path \"$persist_dir\\themes\\*.omp.json\")) {",
         "   New-Item -Path \"$persist_dir\\themes\" -ItemType Directory -Force | Out-Null",
+        "   Get-ChildItem -Path \"$persist_dir\\themes\" | Remove-Item -Force -Recurse",
         "   Invoke-Webrequest https://github.com/JanDeDobbeleer/oh-my-posh3/releases/latest/download/themes.zip -OutFile \"$persist_dir\\themes\\themes.zip\"",
         "   Expand-Archive \"$persist_dir\\themes\\themes.zip\" -DestinationPath \"$persist_dir\\themes\" -Force",
         "   Remove-Item \"$persist_dir\\themes\\themes.zip\"",
