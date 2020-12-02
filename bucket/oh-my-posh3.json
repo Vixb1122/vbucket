@@ -47,8 +47,10 @@
         "if (!(Test-Path \"$persist_dir\\theme.ini\")) {",
         "   $env:OMP_THEME_NAME='jandedobbeleer'",
         "   New-Item \"$dir\\theme.ini\" -Type File -Value $env:OMP_THEME_NAME | Out-Null ",
-        "} else {",
+        "} elseif (!$env:OMP_THEME_NAME) {",
         "   $env:OMP_THEME_NAME= Get-Content \"$persist_dir\\theme.ini\" -Raw",
+        "} else {",
+        "   \"$env:OMP_THEME_NAME\" | Set-Content \"$persist_dir\\theme.ini\" -NoNewLine",
         "}"
     ],
     "uninstaller": {
