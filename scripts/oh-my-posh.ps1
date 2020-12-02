@@ -4,7 +4,7 @@
     $errorCode = 0
     if ($lastCommandSuccess -eq $false) {
         #native app exit code
-        if ($realLASTEXITCODE -is [int]) {
+        if ($realLASTEXITCODE -is [int] -and $realLASTEXITCODE -gt 0) {
             $errorCode = $realLASTEXITCODE
         }
         else {
@@ -22,7 +22,7 @@
     $startInfo.RedirectStandardOutput = $true
     $startInfo.UseShellExecute = $false
     if ($PWD.Provider.Name -eq 'FileSystem') {
-      $startInfo.WorkingDirectory = $PWD.ProviderPath
+        $startInfo.WorkingDirectory = $PWD.ProviderPath
     }
     $process = New-Object System.Diagnostics.Process
     $process.StartInfo = $startInfo
