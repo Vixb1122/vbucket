@@ -1,13 +1,13 @@
 {
-    "version": "3.49.0",
+    "version": "3.50.0",
     "description": "A prompt theme engine for any shell",
     "homepage": "https://ohmyposh.dev",
     "license": "GPL-3.0-only",
     "notes": "Refer to 'https://ohmyposh.dev/docs/installation#4-replace-your-existing-prompt' for shell specific configurations.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/JanDeDobbeleer/oh-my-posh3/releases/download/v3.49.0/posh-windows-wsl-amd64.7z",
-            "hash": "6a40a3d0b5f8ed70233051197c55815816341b5ef7b632433a27a82520062f42"
+            "url": "https://github.com/JanDeDobbeleer/oh-my-posh3/releases/download/v3.50.0/posh-windows-wsl-amd64.7z",
+            "hash": "76313c3dbdffdf86d1137ca6f56c7d0f7fda267d3ff219c6cd8822521ae21374"
         }
     },
     "bin": [
