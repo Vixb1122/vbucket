@@ -11,11 +11,18 @@
             $errorCode = 1
         }
     }
+    
+    $executionTime = -1
+    $history = Get-History -ErrorAction Ignore -Count 1
+    if ($null -ne $history) {
+        $executionTime = $history.Duration.TotalMilliseconds
+    }
+
     $startInfo = New-Object System.Diagnostics.ProcessStartInfo
     $startInfo.FileName = "oh-my-posh.exe"
     $cleanPWD = $PWD.ProviderPath.TrimEnd("\")
     $themeName = [environment]::GetEnvironmentvariable("OMP_THEME_NAME", "User")
-    $startInfo.Arguments = "-config=""$env:OMP_THEME_PATH\$themeName.omp.json"" -error=$errorCode -pwd=""$cleanPWD"""
+    $startInfo.Arguments = "-config=""$env:OMP_THEME_PATH\$themeName.omp.json"" -error=$errorCode -pwd=""$cleanPWD"" -execution-time=$executionTime"
     $startInfo.Environment["TERM"] = "xterm-256color"
     $startInfo.CreateNoWindow = $true
     $startInfo.StandardOutputEncoding = [System.Text.Encoding]::UTF8
