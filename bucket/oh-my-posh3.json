@@ -8,14 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": [
-                "https://github.com/JanDeDobbeleer/oh-my-posh3/releases/download/v3.60.0/posh-windows-amd64.exe#/oh-my-posh.exe",
-                "https://gitee.com/vixb/scoop-vself/raw/master/scripts/oh-my-posh.ps1"
-            ],
-            "hash": [
-                "31bc2fe1d2b26c31c1c65099c22732d12f42d36bc34daa6f4fdfa2689734568a",
-                "4b6f0c7407bce67b636dedfe2829af8a8d432da04ade73eaed326970f09e8ef7"
-            ]
+            "url": "https://github.com/JanDeDobbeleer/oh-my-posh3/releases/download/v3.60.0/posh-windows-amd64.exe#/oh-my-posh.exe",
+            "hash": "31bc2fe1d2b26c31c1c65099c22732d12f42d36bc34daa6f4fdfa2689734568a"
         }
     },
     "bin": [

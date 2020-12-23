@@ -1,1 +1,0 @@
-Invoke-Expression (oh-my-posh --init --shell pwsh --config "$env:OMP_THEME_PATH/$env:OMP_THEME_NAME.omp.json")
