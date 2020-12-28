@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/JanDeDobbeleer/oh-my-posh3/releases/download/v3.65.1/posh-windows-amd64.exe#/oh-my-posh.exe",
-            "hash": "08170cd5fd01895a15cb1051ac6521c3280945ce7ec4637eca9f4a57a3a91dc2"
+            "url": "https://github.com/JanDeDobbeleer/oh-my-posh3/releases/download/v3.65.1/posh-windows-wsl-amd64.7z",
+            "hash": "85f8810d43e26af51be60ac951e15133944d988011ad108c56458afdf7774acd"
         }
     },
     "bin": [
@@ -31,13 +31,6 @@
         "theme.ini"
     ],
     "pre_install": [
-        "if (!(Test-Path \"$persist_dir\\themes\\*.omp.json\")) {",
-        "   New-Item -Path \"$persist_dir\\themes\" -ItemType Directory -Force | Out-Null",
-        "   Get-ChildItem -Path \"$persist_dir\\themes\" | Remove-Item -Force -Recurse",
-        "   Invoke-Webrequest https://github.com/JanDeDobbeleer/oh-my-posh3/releases/latest/download/themes.zip -OutFile \"$persist_dir\\themes\\themes.zip\"",
-        "   Expand-Archive \"$persist_dir\\themes\\themes.zip\" -DestinationPath \"$persist_dir\\themes\" -Force",
-        "   Remove-Item \"$persist_dir\\themes\\themes.zip\"",
-        "}",
         "if (!(Test-Path \"$persist_dir\\theme.ini\")) {",
         "   $env:OMP_THEME_NAME='jandedobbeleer'",
         "   New-Item \"$dir\\theme.ini\" -Type File -Value $env:OMP_THEME_NAME | Out-Null ",
@@ -58,10 +51,9 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/JanDeDobbeleer/oh-my-posh3/releases/download/v$version/posh-windows-amd64.exe#/oh-my-posh.exe",
+                "url": "https://github.com/JanDeDobbeleer/oh-my-posh3/releases/download/v$version/posh-windows-wsl-amd64.7z",
                 "hash": {
-                    "url": "$url.sha256",
-                    "find": "([a-fA-F0-9]{64})"
+                    "url": "$url.sha256"
                 }
             }
         }
