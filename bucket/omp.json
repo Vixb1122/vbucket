@@ -1,15 +1,15 @@
 {
-    "version": "3.94.2",
+    "version": "3.95.0",
     "description": "A prompt theme engine for any shell",
     "homepage": "https://ohmyposh.dev",
     "license": {
         "identifier": "GPL-3.0-only",
-        "url": "https://github.com/JanDeDobbeleer/oh-my-posh3/blob/main/COPYING"
+        "url": "https://github.com/JanDeDobbeleer/oh-my-posh/blob/main/COPYING"
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/JanDeDobbeleer/oh-my-posh3/releases/download/v3.94.2/posh-windows-wsl-amd64.7z",
-            "hash": "3df1fe9fef685437b06758ae73dbfb82c10a90f89749a283a4748166d270ea6d"
+            "url": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v3.95.0/posh-windows-wsl-amd64.7z",
+            "hash": "8c3de49d91ef52f59155dd4ddea623ff070471ab7c6a39ad0f8314912ed09b26"
         }
     },
     "bin": [
@@ -24,7 +24,7 @@
         "OMP_THEME_NAME": "$env:OMP_THEME_NAME"
     },
     "checkver": {
-        "github": "https://github.com/JanDeDobbeleer/oh-my-posh3"
+        "github": "https://github.com/JanDeDobbeleer/oh-my-posh"
     },
     "persist": [
         "themes",
@@ -51,7 +51,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/JanDeDobbeleer/oh-my-posh3/releases/download/v$version/posh-windows-wsl-amd64.7z",
+                "url": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v$version/posh-windows-wsl-amd64.7z",
                 "hash": {
                     "url": "$url.sha256"
                 }
