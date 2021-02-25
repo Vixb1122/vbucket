@@ -13,9 +13,9 @@
         }
     },
     "bin": [
-        "oh-my-posh.exe",
+        "bin\\oh-my-posh.exe",
         [
-            "oh-my-posh.exe",
+            "bin\\oh-my-posh.exe",
             "omp"
         ]
     ],
