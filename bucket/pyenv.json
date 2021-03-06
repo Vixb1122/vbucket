@@ -20,14 +20,7 @@
         "versions",
         "install_cache"
     ],
-    "pre_install": [
-        "function CreateFile([String] $file, [String] $content = $null) {",
-        "    if (!(Test-Path \"$persist_dir\\$file\")) {",
-        "        New-Item -Force -Path \"$persist_dir\\$file\" -ItemType file -Value $content | Out-Null",
-        "    }",
-        "}",
-        "CreateFile 'version'"
-    ],
+    "pre_install": "if (!(Test-Path \"$persist_dir\\version\")) { New-Item \"$dir\\version\" | Out-Null }",
     "checkver": {
         "github": "https://github.com/Vixb1122/pyenv-win"
     },
