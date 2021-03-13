@@ -47,7 +47,7 @@
             "}"
         ]
     },
-    "notes": "Refer to 'https://ohmyposh.dev/docs/installation#4-replace-your-existing-prompt' for shell specific configurations.",
+    "notes": "Refer to 'https://ohmyposh.dev/docs/installation/#3-replace-your-existing-prompt' for shell specific configurations.",
     "autoupdate": {
         "architecture": {
             "64bit": {
