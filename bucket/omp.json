@@ -1,5 +1,5 @@
 {
-    "version": "3.141.1",
+    "version": "3.142.0",
     "description": "A prompt theme engine for any shell",
     "homepage": "https://ohmyposh.dev",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v3.141.1/posh-windows-wsl-amd64.7z",
-            "hash": "563b3e0192e96c702cae856bf5560897b1267f79cf4e22101c53b541e9374171"
+            "url": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v3.142.0/posh-windows-wsl-amd64.7z",
+            "hash": "5e17cc905b4edd358afcb8025bc5fc5506fa3d6c4bc3530f6bf758f096ec3e8e"
         }
     },
     "bin": [
