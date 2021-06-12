@@ -1,12 +1,12 @@
 {
-    "version": "2.64.7.4",
+    "version": "2.64.8",
     "description": "pyenv for Windows. pyenv is a simple python version management tool. It lets you easily switch between multiple versions of Python. It's simple, unobtrusive, and follows the UNIX tradition of single-purpose tools that do one thing well.",
     "homepage": "https://github.com/pyenv-win/pyenv-win",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Vixb1122/pyenv-win/releases/download/v2.64.7.4/pyenv-win.7z",
-            "hash": "c920ead337facd2a680947f7ac31e107dfe2d02170732b77cfb06655d71e3f8c"
+            "url": "https://github.com/Vixb1122/pyenv-win/releases/download/v2.64.8/pyenv-win.7z",
+            "hash": "a55607a24a13cff4251b1df711da3aaa4ae578e9118e868597b1aba862159d8f"
         }
     },
     "bin": "bin\\pyenv.bat",
