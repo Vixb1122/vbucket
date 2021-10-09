@@ -6,7 +6,7 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/Vixb1122/pyenv-win/releases/download/v2.64.11/pyenv-win.7z",
-            "hash": "9f60869c7642977af73a199ec7debc1a4966f54844943a75bd080b5fa49df177"
+            "hash": "edaeea9138b35aa24e1405d6b4268c1a82af25784e9a3cd3800a2f6e1f3c6448"
         }
     },
     "bin": "bin\\pyenv.bat",
