@@ -1,5 +1,5 @@
 {
-    "version": "5.7.2",
+    "version": "5.7.4",
     "description": "A prompt theme engine for any shell",
     "homepage": "https://ohmyposh.dev",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v5.7.2/posh-windows-wsl-amd64.7z",
-            "hash": "a08532c944fba25e4cc36a945c33b9365837235cc6378a2cd18e79cbb341c7dc"
+            "url": "https://hub.fastgit.org/JanDeDobbeleer/oh-my-posh/releases/download/v5.7.4/posh-windows-wsl-amd64.7z",
+            "hash": "33cafbc2889df2225ef9408683e480fff5b74bba28dc0604e2f3001c9feaba50"
         }
     },
     "bin": [
@@ -24,7 +24,7 @@
         "OMP_THEME_NAME": "$env:OMP_THEME_NAME"
     },
     "checkver": {
-        "github": "https://github.com/JanDeDobbeleer/oh-my-posh"
+        "github": "https://hub.fastgit.org/JanDeDobbeleer/oh-my-posh"
     },
     "persist": [
         "themes",
@@ -51,7 +51,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v$version/posh-windows-wsl-amd64.7z",
+                "url": "https://hub.fastgit.org/JanDeDobbeleer/oh-my-posh/releases/download/v$version/posh-windows-wsl-amd64.7z",
                 "hash": {
                     "url": "$url.sha256"
                 }
