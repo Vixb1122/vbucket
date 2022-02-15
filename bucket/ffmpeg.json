@@ -27,7 +27,7 @@
             }
         },
         "hash": {
-            "url": "https://www.gyan.dev/ffmpeg/builds/sha256-release-essentials-7z"
+            "url": "$url.sha256"
         }
     }
 }
