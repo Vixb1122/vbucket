@@ -2,10 +2,7 @@
     "version": "7.24.0",
     "description": "A prompt theme engine for any shell",
     "homepage": "https://ohmyposh.dev",
-    "license": {
-        "identifier": "GPL-3.0-only",
-        "url": "https://github.com/JanDeDobbeleer/oh-my-posh/blob/main/COPYING"
-    },
+    "license": "MIT",
     "architecture": {
         "64bit": {
             "url": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v7.24.0/posh-windows-amd64.7z",
