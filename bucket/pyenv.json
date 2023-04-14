@@ -11,7 +11,9 @@
     },
     "bin": "bin\\pyenv.bat",
     "env_set": {
-        "PYENV": "$dir"
+        "PYENV": "$dir",
+        "PYENV_ROOT": "$dir",
+        "PYENV_HOME": "$dir"
     },
     "env_add_path": "shims",
     "persist": [
