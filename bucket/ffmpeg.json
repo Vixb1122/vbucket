@@ -5,8 +5,8 @@
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://www.gyan.dev/ffmpeg/builds/ffmpeg-release-essentials.7z",
-            "hash": "35ff310ed4efb2945175251066de6325321d62533fec0f54a4e250f9e90ee0fb",
+            "url": "https://www.gyan.dev/ffmpeg/builds/packages/ffmpeg-6.0-essentials_build.7z",
+            "hash": "ee343e25f71cfd5b9de1f800dba2e5d4fd6da25118a82035acf7363f8086daa9",
             "extract_dir": "ffmpeg-6.0-essentials_build"
         }
     },
@@ -16,13 +16,13 @@
         "bin\\ffprobe.exe"
     ],
     "checkver": {
-        "url": "https://www.gyan.dev/ffmpeg/builds/release-version",
+        "url": "https://www.gyan.dev/ffmpeg/builds/ffmpeg-release-essentials.7z.ver",
         "regex": "([\\d.-]+)"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://www.gyan.dev/ffmpeg/builds/ffmpeg-release-essentials.7z",
+                "url": "https://www.gyan.dev/ffmpeg/builds/packages/ffmpeg-$version-essentials_build.7z",
                 "extract_dir": "ffmpeg-$version-essentials_build"
             }
         },
