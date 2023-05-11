@@ -16,12 +16,24 @@
             ]
         }
     },
+    "installer": {
+        "script":[
+            "if (Test-Path \"$env:AppData\\Fiddler Everywhere\") {",
+            "    info '[Persistent AppData]: Moving user data...'",
+            "    ensure \"$persist_dir\\UserData\" | Out-Null",
+            "    Copy-Item \"$env:AppData\\Fiddler Everywhere\\*\" \"$persist_dir\\UserData\\\" -Recurse -Force -ErrorAction 'SilentlyContinue'",
+            "    Remove-Item \"$env:AppData\\Fiddler Everywhere\" -Recurse -Force -ErrorAction 'SilentlyContinue'",
+            "}",
+        ]
+    },
     "shortcuts": [
         [
             "Fiddler Everywhere.exe",
-            "Fiddler Everywhere"
+            "Fiddler Everywhere",
+            "--user-data-dir=\"$persist_dir\\UserData\""
         ]
     ],
+    "persist": "UserData",
     "checkver": {
         "url": "https://downloads.getfiddler.com/win/latest.yml",
         "regex": "version:\\s+([\\d.]+)"
