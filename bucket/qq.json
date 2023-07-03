@@ -1,5 +1,5 @@
 {
-    "version": "9.8.5.14480",
+    "version": "9.9.0.14569",
     "description": "An instant messaging tool that gives you the best way to keep in touch with your friends and family.",
     "homepage": "https://im.qq.com",
     "license": {
@@ -8,18 +8,16 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://dldir1.qq.com/qqfile/qq/QQNT/c413e6c5/QQ9.8.5.14480_x64.exe#/dl.7z",
-            "hash": "2955b947f2fcb402314eea39d0fc8382f117c415f892b02a73edf0fae8b3b3f2",
+            "url": "https://dldir1.qq.com/qqfile/qq/QQNT/bbabcfd7/QQ9.9.0.14569_x64.exe",
+            "hash": "f9f9831648cae6244e3a9685f82712d2626b87e26eacfa1ab764888e03c8bc71"
         },
-        "32bit":{
-            "url": "https://dldir1.qq.com/qqfile/qq/QQNT/36e88480/QQ9.8.5.14086_x86.exe#/dl.7z",
-            "hash": "edfdf6bd8fb77b3f024ce776069b903bb348d77e31deb04e3c5b372c6ce83ce2",
+        "32bit": {
+            "url": "https://dldir1.qq.com/qqfile/qq/QQNT/b62fc715/QQ9.9.0.14569_x86.exe",
+            "hash": "133ee4b6b1bdb5b5422983e23fc770ac4010640208c9ddad7b4771ce8552ea0c"
         }
     },
     "extract_dir": "Files",
-    "pre_install": [
-        "Remove-Item \"$dir\\`$*\", \"$dir\\Uninst*\" -Recurse"
-    ],
+    "pre_install": "Remove-Item \"$dir\\`$*\", \"$dir\\Uninst*\" -Recurse",
     "installer": {
         "script": [
             "Import-Module $(Join-Path $(Find-BucketDirectory -Root -Name dorado) scripts/DoradoUtils.psm1)",
@@ -40,5 +38,19 @@
             "QQ"
         ]
     ],
-    "persist": "UserData"
+    "persist": "UserData",
+    "checkver": {
+        "url": "https://cdn-go.cn/qq-web/im.qq.com_new/latest/rainbow/windowsDownloadUrl.js",
+        "regex": "QQNT/(?<code32>[\\w.]+)/QQ([\\d.]+)_x.*QQNT/(?<code64>[\\w.]+)/"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://dldir1.qq.com/qqfile/qq/QQNT/$matchCode64/QQ$version_x64.exe"
+            },
+            "32bit": {
+                "url": "https://dldir1.qq.com/qqfile/qq/QQNT/$matchCode32/QQ$version_x86.exe"
+            }
+        }
+    }
 }
