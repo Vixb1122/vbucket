@@ -1,20 +1,20 @@
 {
-    "version": "3.2.8",
+    "version": "3.2.9",
     "description": "Cross-platform desktop video resource player, free and beautiful.",
     "homepage": "https://github.com/Hiram-Wong/ZyPlayer",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Hiram-Wong/ZyPlayer/releases/download/v3.2.8/ZYPlayer-win-3.2.8-x64.exe#/dl.7z",
-            "hash": "sha512:619030151f700e1659b93fcdf5c7fc2e3bb59cbc7713b3560f180ad33a03d59c374de55734dcbaafb18afd419984a410f60f0f588bb39ab81fd8194dd064b2ac",
+            "url": "https://github.com/Hiram-Wong/ZyPlayer/releases/download/v3.2.9/ZYPlayer-win-3.2.9-x64.exe#/dl.7z",
+            "hash": "sha512:03f5defe388055496d33b4a7ea9f9cbfb554d48c9eb8eb3f475af6930c3503a29ab0c681ce13a3185e720b7fafff12393b646cdae272a4394b82a0248e0e41dd",
             "pre_install": [
                 "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
                 "Remove-Item \"$dir\\`$*\", \"$dir\\Uninst*\" -Recurse"
             ]
         },
         "32bit": {
-            "url": "https://github.com/Hiram-Wong/ZyPlayer/releases/download/v3.2.8/ZYPlayer-win-3.2.8-ia32.exe#/dl.7z",
-            "hash": "sha512:88b7c000c6a7da97c19a8d4ee0fad660c268391fb6107a16bd2f5b6d357424b50879655e1cf3f632772740241beaed57f31548fc80704802f27056d3bde40ec0",
+            "url": "https://github.com/Hiram-Wong/ZyPlayer/releases/download/v3.2.9/ZYPlayer-win-3.2.9-ia32.exe#/dl.7z",
+            "hash": "sha512:217aece5b1213409453deaa9fd6516c78df10977d3cb760a9a8f39c13b7caf8c17368224e071dcf0f4bb02c80781efed7ed6dcb26b66977f7f536e66228d4390",
             "pre_install": [
                 "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-32.7z\" \"$dir\"",
                 "Remove-Item \"$dir\\`$*\", \"$dir\\Uninst*\" -Recurse"
