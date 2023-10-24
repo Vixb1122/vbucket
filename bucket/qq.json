@@ -1,5 +1,5 @@
 {
-    "version": "9.9.3.17654",
+    "version": "9.9.3.17749",
     "description": "An instant messaging tool that gives you the best way to keep in touch with your friends and family.",
     "homepage": "https://im.qq.com",
     "license": {
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://dldir1.qq.com/qqfile/qq/QQNT/01fa0df8/QQ9.9.3.17654_x64.exe#/dl.7z",
-            "hash": "9fab12a584793b9c8ee59135d8b459b018bc3738309b19bfd9e6d1b1388ef6eb"
+            "url": "https://dldir1.qq.com/qqfile/qq/QQNT/8d162973/QQ9.9.3.17749_x64.exe#/dl.7z",
+            "hash": "a388e9273b5d33bd44b1bb3f73d50d28c2873d375e5eefaacfec57bfa5dff7b8"
         },
         "32bit": {
-            "url": "https://dldir1.qq.com/qqfile/qq/QQNT/e9b251df/QQ9.9.3.17654_x86.exe#/dl.7z",
-            "hash": "f9e03bd3bfbc38f6c117c4d7b9afffdcfbab2c38d7548762dad9c8542c20f0c4"
+            "url": "https://dldir1.qq.com/qqfile/qq/QQNT/3b5b0064/QQ9.9.3.17749_x86.exe#/dl.7z",
+            "hash": "1357db90b7ae2f9598ee9a0e742850963bcb44e0751860d394519ef98428c690"
         }
     },
     "extract_dir": "Files",
