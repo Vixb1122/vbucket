@@ -1,13 +1,13 @@
 {
-    "version": "6.0",
+    "version": "6.1",
     "description": "A complete, cross-platform solution to record, convert and stream audio and video.",
     "homepage": "https://ffmpeg.org",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://www.gyan.dev/ffmpeg/builds/packages/ffmpeg-6.0-essentials_build.7z",
-            "hash": "ee343e25f71cfd5b9de1f800dba2e5d4fd6da25118a82035acf7363f8086daa9",
-            "extract_dir": "ffmpeg-6.0-essentials_build"
+            "url": "https://www.gyan.dev/ffmpeg/builds/packages/ffmpeg-6.1-essentials_build.7z",
+            "hash": "1da2aa73766c9b1a04e7a7d694470c0ac2b6d9ba99e1a7b879780ce177aa07ce",
+            "extract_dir": "ffmpeg-6.1-essentials_build"
         }
     },
     "bin": [
