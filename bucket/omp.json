@@ -1,37 +1,37 @@
 {
-    "version": "21.25.0",
+    "version": "21.27.0",
     "description": "A prompt theme engine for any shell",
     "homepage": "https://ohmyposh.dev",
     "license": "MIT",
     "architecture": {
         "64bit": {
             "url": [
-                "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v21.25.0/themes.zip",
-                "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v21.25.0/posh-windows-amd64.exe#/oh-my-posh.exe"
+                "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v21.27.0/themes.zip",
+                "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v21.27.0/posh-windows-amd64.exe#/oh-my-posh.exe"
             ],
             "hash": [
-                "4409c77a47ce3060fc045f6efa060ff410f1c97f45bff30c300153d204dd0d00",
-                "2dfc7a8b32f6a49dd0f4eeb40e8517b52d44828d35cabb7585270e5c8fa840c0"
+                "397b0b8f5e5ce0edcc39e137a08831afb51e64e1eb87f4a660376c5c4e113ed5",
+                "2a39883646dcaa23b85543b047f6a50dc92a8e907a98c37377bf6fc0ed24060b"
             ]
         },
         "32bit": {
             "url": [
-                "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v21.25.0/themes.zip",
-                "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v21.25.0/posh-windows-386.exe#/oh-my-posh.exe"
+                "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v21.27.0/themes.zip",
+                "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v21.27.0/posh-windows-386.exe#/oh-my-posh.exe"
             ],
             "hash": [
-                "4409c77a47ce3060fc045f6efa060ff410f1c97f45bff30c300153d204dd0d00",
-                "ba47ec09f877e6cad41e0a7ffb8f71da5b1a50d087aeb5474df5141aa18bb5a2"
+                "397b0b8f5e5ce0edcc39e137a08831afb51e64e1eb87f4a660376c5c4e113ed5",
+                "192dca4760542ff632937ca30b7a119b89cc471cb34c80c6d302845665092d75"
             ]
         },
         "arm64": {
             "url": [
-                "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v21.25.0/themes.zip",
-                "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v21.25.0/posh-windows-arm64.exe#/oh-my-posh.exe"
+                "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v21.27.0/themes.zip",
+                "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v21.27.0/posh-windows-arm64.exe#/oh-my-posh.exe"
             ],
             "hash": [
-                "4409c77a47ce3060fc045f6efa060ff410f1c97f45bff30c300153d204dd0d00",
-                "0868f547701dfc1470d0525265f27ea5969a34d386a1e68511f2289592e55560"
+                "397b0b8f5e5ce0edcc39e137a08831afb51e64e1eb87f4a660376c5c4e113ed5",
+                "08df86db71bf58cafc20c65ad481385595a4c583bee48bab01b18a5cccce2898"
             ]
         }
     },
