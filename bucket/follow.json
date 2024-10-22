@@ -1,0 +1,56 @@
+{
+    "version": "0.0.1-alpha.21",
+    "description": "🧡 Next generation information browser.",
+    "homepage": "https://follow.is/",
+    "license": "Apache-2.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/RSSNext/Follow/releases/download/v0.0.1-alpha.21/Follow-0.0.1-alpha.21-windows-x64.exe#/dl.7z",
+            "hash": "sha512:592b92314a3ad6b6e81fd53ceb7d46f37afcd4647cd159b1343f06e3ba244943d2af1b7d2a9fe861b43ad483dfb78d73e569967d5868204a6d88817ac524255a"
+        }
+    },
+    "pre_install": [
+        "Get-ChildItem \"$dir\\*\" -Exclude 'Follow-*nupkg' | Remove-Item",
+        "Expand-7zipArchive \"$dir\\Follow-*-full.nupkg\" -ExtractDir 'lib\\net45' -Removal"
+    ],
+    "installer": {
+        "script": [
+            "if (Test-Path \"$env:AppData\\Follow\") {",
+            "    info '[Persistent AppData]: Moving user data...'",
+            "    ensure \"$persist_dir\\UserData\" | Out-Null",
+            "    Copy-Item \"$env:AppData\\Follow\\*\" \"$persist_dir\\UserData\\\" -Recurse -Force -ErrorAction 'SilentlyContinue'",
+            "    Remove-Item \"$env:AppData\\Follow\" -Recurse -Force -ErrorAction 'SilentlyContinue'",
+            "}"
+        ]
+    },
+    "shortcuts": [
+        [
+            "Follow.exe",
+            "Follow",
+            "--user-data-dir=\"$persist_dir\\UserData\""
+        ]
+    ],
+    "persist": "UserData",
+    "checkver": {
+        "url": "https://api.github.com/repositories/783512367/releases",
+        "regex": "tag/v([\\d.\\-a-zA-Z]+)"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/RSSNext/Follow/releases/download/v$version/Follow-$version-windows-x64.exe#/dl.7z",
+                "hash": {
+                    "url": "$baseurl/latest.yml",
+                    "regex": "(?sm)x64.*?sha512:\\s+$base64"
+                }
+            },
+            "arm64": {
+                "url": "https://github.com/RSSNext/Follow/releases/download/v$version/Follow-$version-windows-x64.exe#/dl.7z",
+                "hash": {
+                    "url": "$baseurl/latest.yml",
+                    "regex": "(?sm)arm64.*?sha512:\\s+$base64"
+                }
+            }
+        }
+    }
+}
