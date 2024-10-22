@@ -30,8 +30,7 @@
     "shortcuts": [
         [
             "Follow.exe",
-            "Follow",
-            "--user-data-dir=\"$persist_dir\\UserData\""
+            "Follow"
         ]
     ],
     "persist": "UserData",
