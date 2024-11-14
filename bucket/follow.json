@@ -1,31 +1,28 @@
 {
-    "version": "0.2.0-beta.2",
+    "version": "0.2.1-beta.0",
     "description": "🧡 Next generation information browser.",
     "homepage": "https://follow.is/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/RSSNext/Follow/releases/download/v0.2.0-beta.2/Follow-0.2.0-beta.2-windows-x64.exe#/dl.7z",
-            "hash": "sha512:7e5691ddd14fccd4ecb544302cc1164319bee3350d7c911a21fdf43f1052e18a9d5c6f401718f2a6c18790c19039a5fbd14dc12e52a60e44c8f20b35c62f0c29"
+            "url": "https://github.com/RSSNext/Follow/releases/download/v0.2.1-beta.0/Follow-0.2.1-beta.0-windows-x64.exe#/dl.7z",
+            "hash": "sha512:ff7cf2d5e4ef4711c20a26031900d42b423826304546b4d1bf5ef801d89cbed0d2a3b103794a97f2b458985cdb9ac9339e513322db27cff7cfb7004bfcb07eed"
         }
     },
     "pre_install": [
         "Get-ChildItem \"$dir\\*\" -Exclude 'Follow-*nupkg' | Remove-Item",
         "Expand-7zipArchive \"$dir\\Follow-*-full.nupkg\" -ExtractDir 'lib\\net45' -Removal"
     ],
-    "installer": {
-        "script": [
-            "Import-Module $(Join-Path $(Find-BucketDirectory -Root -Name dorado) scripts/DoradoUtils.psm1)",
-            "Mount-ExternalRuntimeData -Source \"$persist_dir\\UserData\" -Target \"$env:APPDATA\\Follow\"",
-            "Remove-Module -Name DoradoUtils"
-        ]
-    },
+    "post_install": [
+        "if (Test-Path $env:APPDATA\\Follow) {",
+        "    Write-Host \"`r`nMove config from non-portable version...\"",
+        "    Copy-Item -Path $env:APPDATA\\Follow\\* -Destination \"$persist_dir\\UserData\" -Force -Recurse | Out-Null",
+        "    Remove-Item $env:APPDATA\\Follow -Force -Recurse",
+        "}",
+        "New-Item -ItemType Junction -Path $env:APPDATA\\Follow -Target $persist_dir\\UserData | Out-Null"
+    ],
     "uninstaller": {
-        "script": [
-            "Import-Module $(Join-Path $(Find-BucketDirectory -Root -Name dorado) scripts/DoradoUtils.psm1)",
-            "Dismount-ExternalRuntimeData -Target \"$env:APPDATA\\Follow\"",
-            "Remove-Module -Name DoradoUtils"
-        ]
+        "script": "Remove-Item $env:APPDATA\\Follow -Force -Recurse"
     },
     "shortcuts": [
         [
