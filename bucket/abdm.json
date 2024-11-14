@@ -1,0 +1,43 @@
+{
+    "version": "1.4.2",
+    "description": "A download manager that speeds up your downloads",
+    "homepage": "https://abdownloadmanager.com/",
+    "license": "Apache-2.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/amir1376/ab-download-manager/releases/download/v1.4.2/ABDownloadManager_1.4.2_windows.zip",
+            "hash": "md5:8eb4fee6d657e7577807283e7f23ca0c"
+        }
+    },
+    "extract_dir": "ABDownloadManager",
+    "post_install": [
+        "if (Test-Path $env:USERPROFILE\\.abdm) {",
+        "    Write-Host \"`r`nMove config from non-portable version...\"",
+        "    Copy-Item -Path $env:USERPROFILE\\.abdm\\* -Destination \"$persist_dir\\UserData\" -Force -Recurse | Out-Null",
+        "    Remove-Item $env:USERPROFILE\\.abdm -Force -Recurse",
+        "}",
+        "New-Item -ItemType Junction -Path $env:USERPROFILE\\.abdm -Target $persist_dir\\UserData | Out-Null"
+    ],
+    "uninstaller": {
+        "script": "Remove-Item $env:USERPROFILE\\.abdm -Force -Recurse"
+    },
+    "shortcuts": [
+        [
+            "ABDownloadManager.exe",
+            "ABDownloadManager"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/amir1376/ab-download-manager"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/amir1376/ab-download-manager/releases/download/v$version/ABDownloadManager_$version_windows.zip"
+            }
+        },
+        "hash": {
+            "url": "$url.md5"
+        }
+    }
+}
