@@ -27,6 +27,7 @@
             "ABDownloadManager"
         ]
     ],
+    "persist": "UserData",
     "checkver": {
         "github": "https://github.com/amir1376/ab-download-manager"
     },
