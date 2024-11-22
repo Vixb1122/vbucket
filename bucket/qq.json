@@ -22,19 +22,16 @@
     },
     "extract_dir": "Files",
     "pre_install": "Remove-Item \"$dir\\`$*\", \"$dir\\Uninst*\" -Recurse",
-    "installer": {
-        "script": [
-            "Import-Module $(Join-Path $(Find-BucketDirectory -Root -Name dorado) scripts/DoradoUtils.psm1)",
-            "Mount-ExternalRuntimeData -Source \"$persist_dir\\UserData\" -Target \"$env:APPDATA\\QQ\"",
-            "Remove-Module -Name DoradoUtils"
-        ]
-    },
+    "post_install": [
+        "if (Test-Path $env:APPDATA\\QQ) {",
+        "    Write-Host \"`r`nMove config from non-portable version...\"",
+        "    Copy-Item -Path $env:APPDATA\\QQ\\* -Destination \"$persist_dir\\UserData\" -Force -Recurse | Out-Null",
+        "    Remove-Item $env:APPDATA\\QQ -Force -Recurse",
+        "}",
+        "New-Item -ItemType Junction -Path $env:APPDATA\\QQ -Target $persist_dir\\UserData | Out-Null"
+    ],
     "uninstaller": {
-        "script": [
-            "Import-Module $(Join-Path $(Find-BucketDirectory -Root -Name dorado) scripts/DoradoUtils.psm1)",
-            "Dismount-ExternalRuntimeData -Target \"$env:APPDATA\\QQ\"",
-            "Remove-Module -Name DoradoUtils"
-        ]
+        "script": "Remove-Item $env:APPDATA\\QQ -Force -Recurse"
     },
     "shortcuts": [
         [
