@@ -1,16 +1,16 @@
 {
-    "version": "1.27.3",
+    "version": "1.27.5",
     "description": "📱 Graphical Scrcpy to display and control Android, devices powered by Electron. ",
     "homepage": "https://github.com/viarotel-org/escrcpy",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/viarotel-org/escrcpy/releases/download/v1.27.3/Escrcpy-1.27.3-win-setup-x64.exe#/dl.7z",
-            "hash": "sha512:04ebee30b43b682161e9e2805df93bdb3bd4b21a3fe3a61c5a2c742c6f6f86c0d7297338637cbd128b407d43d0db09334895028a3d408f0dfee3edfd6b1f336b"
+            "url": "https://github.com/viarotel-org/escrcpy/releases/download/v1.27.5/Escrcpy-1.27.5-win-setup-x64.exe#/dl.7z",
+            "hash": "sha512:9cd727617100a4e5ce8703e24579e3012499719f1ab44002071b3750463c4762bce96675a7d82c0c7847b0c7dd773a8e3c0c5ada57a99bebf74bd683ac38e85e"
         },
         "arm64": {
-            "url": "https://github.com/viarotel-org/escrcpy/releases/download/v1.27.3/Escrcpy-1.27.3-win-setup-arm64.exe#/dl.7z",
-            "hash": "sha512:9c5e0dfc9eb21ab958f15712dc4272634947ea6b13834404454356b04d1ea1a692e597f561f94aabf04657862e5cf2c79ad517652e4b8d30e49b84b972e5f232"
+            "url": "https://github.com/viarotel-org/escrcpy/releases/download/v1.27.5/Escrcpy-1.27.5-win-setup-arm64.exe#/dl.7z",
+            "hash": "sha512:20e06323428031c246cfb31d205e48e387690ed7eb5980662c129492cb95b478252ed1af451fec91a9254e41e1a311d926ded091c5554cf85e4cbbb397118cfa"
         }
     },
     "pre_install": [
