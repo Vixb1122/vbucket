@@ -1,5 +1,5 @@
 {
-    "version": "0.44.0",
+    "version": "0.44.5",
     "description": "The AI Code Editor",
     "homepage": "https://www.cursor.com/",
     "license": {
@@ -8,16 +8,16 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://download.todesktop.com/230313mzl4w4u92/Cursor%20Setup%200.44.0%20-%20Build%202412187f9v0nffu-x64.exe#/dl.7z",
-            "hash": "sha512:5907778a4de454ad538e7f826f8f5e9c6eac68de2b57a7054f3d47b269db95ba02eff4c903cbd138313f8ac0d582dea38a6bce2d41cbd6a7bea7a93e0267b893",
+            "url": "https://download.todesktop.com/230313mzl4w4u92/Cursor%20Setup%200.44.5%20-%20Build%20241220s3ux0e1tv-x64.exe#/dl.7z",
+            "hash": "sha512:422879bcadf463841834679dec4b934e93805b5852c52a3ee69e5e24062e6c12a90392d19b91c2461dea2d37869aa950ea8052eb321d4bbf0dc22f9a0e5d9bc6",
             "pre_install": [
                 "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
                 "Remove-Item \"$dir\\`$*\", \"$dir\\Uninst*\" -Recurse"
             ]
         },
         "arm64": {
-            "url": "https://download.todesktop.com/230313mzl4w4u92/Cursor%20Setup%200.44.0%20-%20Build%202412187f9v0nffu-arm64.exe#/dl.7z",
-            "hash": "sha512:f012e28546c2d072373b75a77621d98f2d92958ec45fcec0084a0f92dfa4ce104b0aad972a0e17d7f90bac28cb29f2ff8ae7b7a661eb3e804d899ddceb568fd6",
+            "url": "https://download.todesktop.com/230313mzl4w4u92/Cursor%20Setup%200.44.5%20-%20Build%20241220s3ux0e1tv-arm64.exe#/dl.7z",
+            "hash": "sha512:91d718c92d86ce2c32ff44d8edc057d770fe0ec1eeb453de32ebce848df593525f002767d77dcff7aa56614a280f451170b0453d6f5f02cfa2e2f3a13e2d1a29",
             "pre_install": [
                 "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-arm64.7z\" \"$dir\"",
                 "Remove-Item \"$dir\\`$*\", \"$dir\\Uninst*\" -Recurse"
