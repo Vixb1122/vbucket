@@ -1,20 +1,20 @@
 {
-    "version": "25.0.0",
+    "version": "25.2.0",
     "description": "A prompt theme engine for any shell",
     "homepage": "https://ohmyposh.dev",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v25.0.0/posh-windows-amd64.exe#/oh-my-posh.exe",
-            "hash": "4013a2099da89f28b7a22e2ff06c88b9d39b77c79479a853861e66a02ff45949"
+            "url": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v25.2.0/posh-windows-amd64.exe#/oh-my-posh.exe",
+            "hash": "4202103cca3f0c116f9e1435495983057383871bea14434ba4f0a572935af792"
         },
         "32bit": {
-            "url": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v25.0.0/posh-windows-386.exe#/oh-my-posh.exe",
-            "hash": "0a26f90d4e54661070f256b62b9034ad5bcf5ec4852f2fab11462fa38cb754b8"
+            "url": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v25.2.0/posh-windows-386.exe#/oh-my-posh.exe",
+            "hash": "5c661abdd1c54e0c0b02a99bbd1e2c7e34bae81c476f9327a155e9c7453b5fc4"
         },
         "arm64": {
-            "url": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v25.0.0/posh-windows-arm64.exe#/oh-my-posh.exe",
-            "hash": "5e965df584a9fba2c34c3dd186dee4f8d40fb50f238c40b47fb1eed07cce6d69"
+            "url": "https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v25.2.0/posh-windows-arm64.exe#/oh-my-posh.exe",
+            "hash": "45b2f98087f82d6f371a22b72c8339cd0513dd42cd089ee822fef8fe92016bf6"
         }
     },
     "bin": [
