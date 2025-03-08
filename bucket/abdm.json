@@ -13,21 +13,17 @@
     "post_install": [
         "if (Test-Path $env:USERPROFILE\\.abdm) {",
         "    Write-Host \"`r`nMove config from non-portable version...\"",
-        "    Copy-Item -Path $env:USERPROFILE\\.abdm\\* -Destination \"$persist_dir\\UserData\" -Force -Recurse | Out-Null",
+        "    Copy-Item -Path $env:USERPROFILE\\.abdm\\* -Destination \"$persist_dir\\.abdm\" -Force -Recurse | Out-Null",
         "    Remove-Item $env:USERPROFILE\\.abdm -Force -Recurse",
-        "}",
-        "New-Item -ItemType Junction -Path $env:USERPROFILE\\.abdm -Target $persist_dir\\UserData | Out-Null"
+        "}"
     ],
-    "uninstaller": {
-        "script": "Remove-Item $env:USERPROFILE\\.abdm -Force -Recurse"
-    },
     "shortcuts": [
         [
             "ABDownloadManager.exe",
             "ABDownloadManager"
         ]
     ],
-    "persist": "UserData",
+    "persist": ".abdm",
     "checkver": {
         "github": "https://github.com/amir1376/ab-download-manager"
     },
