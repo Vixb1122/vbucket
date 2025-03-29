@@ -1,12 +1,12 @@
 {
-    "version": "0.3.13",
+    "version": "0.4.0",
     "description": "🧡 Next generation information browser.",
     "homepage": "https://follow.is/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/RSSNext/Folo/releases/download/v0.3.13/Folo-0.3.13-windows-x64.exe#/dl.7z",
-            "hash": "sha512:28aefa692b844ff72d7c01d6e3b9dd0b52dbdb73d001367082876920548abf48e03ad12a33bc7c09fcac213e832a8ccdd0163df51e1255db68ab3aaf0927f537"
+            "url": "https://github.com/RSSNext/Folo/releases/download/v0.4.0/Folo-0.4.0-windows-x64.exe#/dl.7z",
+            "hash": "sha512:6376038b79d9f8cfc9cfda01f0e059351c3f21ce3cf04ca39f285e24425d9d82bdb2580c40e8541b0049addf89d6e348c5b09fea9056fbabbeb349ba820c33fd"
         }
     },
     "pre_install": [
