@@ -1,15 +1,15 @@
 {
-    "version": "0.5.0",
+    "version": "0.6.0",
     "description": "a project configuration and build tool with a focus on the user experience and the IDE support",
     "homepage": "https://github.com/JetBrains/amper",
     "license": "Apache-2.0",
     "url": [
-        "https://packages.jetbrains.team/maven/p/amper/amper/org/jetbrains/amper/cli/0.5.0/cli-0.5.0-wrapper.bat#/amper.bat",
-        "https://packages.jetbrains.team/maven/p/amper/amper/org/jetbrains/amper/cli/0.5.0/cli-0.5.0-dist.tgz"
+        "https://packages.jetbrains.team/maven/p/amper/amper/org/jetbrains/amper/cli/0.6.0/cli-0.6.0-wrapper.bat#/amper.bat",
+        "https://packages.jetbrains.team/maven/p/amper/amper/org/jetbrains/amper/cli/0.6.0/cli-0.6.0-dist.tgz"
     ],
     "hash": [
-        "6a5627ab242e5acdde2573146854d65858535eceffa7397bd0677576ed342370",
-        "054f8a3a009d1f5bd749efff7fc97fb3c773d3ad6505120eb320ddb2ed17fb9b"
+        "3e5810ba42aed8001b0a6a648c149e8048c1c15a6aa3966fa48cc35f387db974",
+        "82565f92c3dbe1090d4191c02ade83fb0ea463013dc966b0274c377b14ae29b9"
     ],
     "suggest": {
         "JDK": "java/intellij-jbr21"
