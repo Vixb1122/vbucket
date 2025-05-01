@@ -1,5 +1,5 @@
 {
-    "version": "1.7.2",
+    "version": "1.7.3",
     "description": "The new purpose-built IDE to harness magic",
     "homepage": "https://windsurf.com/",
     "license": {
@@ -9,12 +9,12 @@
     "innosetup": true,
     "architecture": {
         "64bit": {
-            "url": "https://windsurf-stable.codeiumdata.com/win32-x64-user/stable/619323b3cdd4a88a75f3b5fa39dba02c3b9e14a9/WindsurfUserSetup-x64-1.7.2.exe",
-            "hash": "5cdc9ff47045a1a169670977a3365cf1f817143a82218dfa5354a3ce0f347eb2"
+            "url": "https://windsurf-stable.codeiumdata.com/win32-x64-user/stable/71eeb18eeed7897bea630fcaba7d37c49c78b05e/WindsurfUserSetup-x64-1.7.3.exe",
+            "hash": "fb8649e59605153514d0fb4ecea6b85f3bbf4d6a9d0975551ae352eeabeb5306"
         },
         "arm64": {
-            "url": "https://windsurf-stable.codeiumdata.com/win32-arm64-user/stable/619323b3cdd4a88a75f3b5fa39dba02c3b9e14a9/WindsurfUserSetup-arm64-1.7.2.exe",
-            "hash": "8a9c7e02b93252282a0f70a1009d8bc80289196198a46073ef30a5766764d3b3"
+            "url": "https://windsurf-stable.codeiumdata.com/win32-arm64-user/stable/71eeb18eeed7897bea630fcaba7d37c49c78b05e/WindsurfUserSetup-arm64-1.7.3.exe",
+            "hash": "2477486daed0ef9a45eb3941d74f9b41d9bc989daf972c39ccbd1d61fc8578b9"
         }
     },
     "extract_dir": "{code_GetDestDir}",
