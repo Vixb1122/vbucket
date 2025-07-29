@@ -1,5 +1,5 @@
 {
-    "version": "9.9.20.250710.01",
+    "version": "9.9.20.250724.01",
     "description": "An instant messaging tool that gives you the best way to keep in touch with your friends and family.",
     "homepage": "https://im.qq.com",
     "license": {
@@ -8,16 +8,16 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://dldir1.qq.com/qqfile/qq/QQNT/Windows/QQ_9.9.20_250710_x64_01.exe#/dl.7z",
-            "hash": "b7c2571363d2e28d4a16268118cf5b9f27c84f93397603591471b0c79d654bbe"
+            "url": "https://dldir1.qq.com/qqfile/qq/QQNT/Windows/QQ_9.9.20_250724_x64_01.exe#/dl.7z",
+            "hash": "59b097078bd5b3bc6e1029a1dc617559c2d82a8d79fc60798fad5104dc44883c"
         },
         "32bit": {
-            "url": "https://dldir1.qq.com/qqfile/qq/QQNT/Windows/QQ_9.9.20_250710_x86_01.exe#/dl.7z",
-            "hash": "2917d2d41044b10105365d1eed78117cb6ffa281ed63f59ef5f8477d1aa979f0"
+            "url": "https://dldir1.qq.com/qqfile/qq/QQNT/Windows/QQ_9.9.20_250724_x86_01.exe#/dl.7z",
+            "hash": "7a0d51871d2b5add030633b6b87a834119b60daad1098b3747cc7121da4278aa"
         },
         "arm64": {
-            "url": "https://dldir1.qq.com/qqfile/qq/QQNT/Windows/QQ_9.9.20_250710_arm64_01.exe#/dl.7z",
-            "hash": "67a98701d80125d05ba855707d42b0fdf1d0c93c3bacf9b2eabd4fed6a118c3d"
+            "url": "https://dldir1.qq.com/qqfile/qq/QQNT/Windows/QQ_9.9.20_250724_arm64_01.exe#/dl.7z",
+            "hash": "8f1a08f515e93585523412b9435f27e052a0d464eb53658a9e991b084965f64d"
         }
     },
     "extract_dir": "Files",
