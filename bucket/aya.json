@@ -1,0 +1,44 @@
+{
+    "version": "1.12.2",
+    "description": "AYA is a desktop application for easily controlling android devices, which can be considered as a GUI wrapper for ADB.",
+    "homepage": "https://aya.liriliri.io",
+    "license": "AGPL-3.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/liriliri/aya/releases/download/v1.12.2/AYA-1.12.2-win-x64.exe#/dl.7z",
+            "hash": "8e9b09f1cc85600f59c18220d2498b909663011aebdb989cba12c2da2a6253c0",
+            "pre_install": [
+                "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
+                "Remove-Item \"$dir\\`$*\", \"$dir\\Uninst*\" -Recurse"
+            ]
+        }
+    },
+    "installer": {
+        "script": [
+            "if (Test-Path \"$env:AppData\\AYA\") {",
+            "    info '[Persistent AppData]: Moving user data...'",
+            "    ensure \"$persist_dir\\UserData\" | Out-Null",
+            "    Copy-Item \"$env:AppData\\AYA\\*\" \"$persist_dir\\UserData\\\" -Recurse -Force -ErrorAction 'SilentlyContinue'",
+            "    Remove-Item \"$env:AppData\\AYA\" -Recurse -Force -ErrorAction 'SilentlyContinue'",
+            "}"
+        ]
+    },
+    "shortcuts": [
+        [
+            "AYA.exe",
+            "AYA",
+            "--user-data-dir=\"$persist_dir\\UserData\""
+        ]
+    ],
+    "persist": "UserData",
+    "checkver": {
+        "github": "https://github.com/liriliri/aya"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/liriliri/aya/releases/download/v$version/AYA-$version-win-x64.exe#/dl.7z"
+            }
+        }
+    }
+}
