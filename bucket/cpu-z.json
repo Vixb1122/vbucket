@@ -1,10 +1,10 @@
 {
-    "version": "2.16",
+    "version": "2.17",
     "description": "System information software",
     "homepage": "https://www.cpuid.com/softwares/cpu-z.html",
     "license": "Freeware",
-    "url": "http://download.cpuid.com/cpu-z/cpu-z_2.16-cn.zip",
-    "hash": "e39c371a1aaa3903a0f2a4b6db940f3a1fd6c125a3aab80857a5b710064b25d6",
+    "url": "http://download.cpuid.com/cpu-z/cpu-z_2.17-cn.zip",
+    "hash": "9e04d1735b29cfa18fbaaef03230ec8acab94bdefb5af135ce6dc3505207a428",
     "architecture": {
         "64bit": {
             "bin": [
