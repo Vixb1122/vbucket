@@ -1,13 +1,13 @@
 {
-    "version": "2.3.1",
+    "version": "2.4.0",
     "description": "A node-based visual tool for organizing thoughts and notes in a non-linear way.",
     "homepage": "https://project-graph.top/",
     "license": "Unknown",
     "notes": "If the GUI does not work properly, you may install Microsoft Edge WebView2 Runtime (https://go.microsoft.com/fwlink/p/?LinkId=2124703) manually.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/graphif/project-graph/releases/download/v2.3.1/Project.Graph_2.3.1_x64-setup.exe#/dl.7z",
-            "hash": "dd1c0fa7798f27d54baa0803f5c41f8901453fa47e59b59806921233f99553ae"
+            "url": "https://github.com/graphif/project-graph/releases/download/v2.4.0/Project.Graph_2.4.0_x64-setup.exe#/dl.7z",
+            "hash": "162d4597022e3644cb8ce919056f5c151a06ea337765fc5bcbd5c212a6592c7a"
         }
     },
     "post_install": "Remove-Item \"$dir\\`$PLUGINSDIR\" -Force -Recurse",
