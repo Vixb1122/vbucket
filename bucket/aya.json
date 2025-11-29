@@ -1,12 +1,12 @@
 {
-    "version": "1.14.0",
+    "version": "1.14.2",
     "description": "AYA is a desktop application for easily controlling android devices, which can be considered as a GUI wrapper for ADB.",
     "homepage": "https://aya.liriliri.io",
     "license": "AGPL-3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/liriliri/aya/releases/download/v1.14.0/AYA-1.14.0-win-x64.exe#/dl.7z",
-            "hash": "1039d6d22f64cc3cf26d4def89f64fcc433af28d7a7add9eb215b7dce28c3f22",
+            "url": "https://github.com/liriliri/aya/releases/download/v1.14.2/AYA-1.14.2-win-x64.exe#/dl.7z",
+            "hash": "e2f580ba4645a3593e8f055a894ae4633e3af8008b3755ee202a8e139b0c7a15",
             "pre_install": [
                 "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
                 "Remove-Item \"$dir\\`$*\", \"$dir\\Uninst*\" -Recurse"
