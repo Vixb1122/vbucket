@@ -1,0 +1,31 @@
+{
+    "version": "1.5",
+    "description": "menubarX for windows",
+    "homepage": "https://github.com/cornradio/tray-chrome",
+    "license": "Unknown",
+    "url": "https://github.com/cornradio/tray-chrome/releases/download/v1.5/TrayChrome.exe",
+    "hash": "c799f424da642f61e5e14e9036440cca9340673205c603e1e4220bc180197c92",
+    "pre_install": [
+        "if (!(Test-Path \"$persist_dir\\bookmarks.json\")) {",
+        "    @('[]') | Add-Content -Path \"$dir\\bookmarks.json\" -Encoding ASCII -Force",
+        "}",
+        "if (!(Test-Path \"$persist_dir\\settings.json\")) {",
+        "    @('{}') | Add-Content -Path \"$dir\\settings.json\" -Encoding ASCII -Force",
+        "}"
+    ],
+    "persist": [
+        "bookmarks.json",
+        "settings.json",
+        "TrayChrome.exe.WebView2"
+    ],
+    "shortcuts": [
+        [
+            "TrayChrome.exe",
+            "TrayChrome"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "url": "https://github.com/cornradio/tray-chrome/releases/download/v$version/TrayChrome.exe"
+    }
+}
