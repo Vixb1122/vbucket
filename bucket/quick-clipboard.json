@@ -1,0 +1,39 @@
+{
+    "version": "0.1.1",
+    "description": "QuickClipboard 是一款剪贴板增强工具，让你的复制与粘贴更加智能、高效与愉悦",
+    "homepage": "https://quickclipboard.cn/",
+    "license": "Apache-2.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/mosheng1/QuickClipboard/releases/download/v0.1.1/QuickClipboard_0.1.1_portable.exe#/QuickClipboard_portable.exe",
+            "hash": "a74ae0599a189efe67f471884b043afc5c3f41b06d682aaf17d66a6782b398e8"
+        }
+    },
+    "pre_install": [
+        "if (!(Test-Path \"$persist_dir\\portable.flag\")) {",
+        "    @(",
+        "        'portable'",
+        "    ) | Add-Content -Path \"$dir\\portable.flag\" -Encoding ASCII -Force",
+        "}"
+    ],
+    "shortcuts": [
+        [
+            "QuickClipboard_portable.exe",
+            "QuickClipboard"
+        ]
+    ],
+    "persist":[
+        "data",
+        "portable.flag"
+    ],
+    "checkver": {
+        "github": "https://github.com/mosheng1/QuickClipboard"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/mosheng1/QuickClipboard/releases/download/v$version/QuickClipboard_$version_portable.exe#/QuickClipboard_portable.exe"
+            }
+        }
+    }
+}
