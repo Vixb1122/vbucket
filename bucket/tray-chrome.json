@@ -1,10 +1,10 @@
 {
-    "version": "1.5",
+    "version": "1.7",
     "description": "menubarX for windows",
     "homepage": "https://github.com/cornradio/tray-chrome",
     "license": "Unknown",
-    "url": "https://github.com/cornradio/tray-chrome/releases/download/v1.5/TrayChrome.exe",
-    "hash": "c799f424da642f61e5e14e9036440cca9340673205c603e1e4220bc180197c92",
+    "url": "https://github.com/cornradio/tray-chrome/releases/download/v1.7/TrayChrome.exe",
+    "hash": "4cc08cd4b042cba86d15fef17d019e2d6dc52a3eaf2b5fa743cb8a9d46a8a78c",
     "pre_install": [
         "if (!(Test-Path \"$persist_dir\\bookmarks.json\")) {",
         "    @('[]') | Add-Content -Path \"$dir\\bookmarks.json\" -Encoding ASCII -Force",
