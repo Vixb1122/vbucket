@@ -1,0 +1,33 @@
+{
+    "version": "1.2.1",
+    "description": "MicYou is a powerful tool that turns your Android device into a high-quality wireless microphone for your PC.",
+    "homepage": "https://github.com/LanRhyme/MicYou",
+    "license": "GPL-3.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/LanRhyme/MicYou/releases/download/v1.2.1/MicYou-Win-1.2.1.zip",
+            "hash": "c70304cfafafdec505e1ee04d486319956f3c26b4dbac4cc8fccb49621325427"
+        }
+    },
+    "pre_install": [
+        "if (!(Test-Path \"$persist_dir\\micyou.conf\")) {",
+        "    New-Item \"$dir\\micyou.conf\" -Type File | Out-Null",
+        "}"
+    ],
+    "extract_dir": "MicYou",
+    "shortcuts": [
+        [
+            "MicYou.exe",
+            "MicYou"
+        ]
+    ],
+    "persist": "micyou.conf",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/LanRhyme/MicYou/releases/download/v$version/MicYou-Win-$version.zip"
+            }
+        }
+    }
+}
