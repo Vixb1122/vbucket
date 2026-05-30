@@ -1,6 +1,6 @@
 {
     "version": "0.3.2",
-    "description": "QuickClipboard 是一款剪贴板增强工具，让你的复制与粘贴更加智能、高效与愉悦",
+    "description": "Efficient clipboard management tool with support for text, images, and file history",
     "homepage": "https://quickclipboard.cn/",
     "license": "Apache-2.0",
     "architecture": {
