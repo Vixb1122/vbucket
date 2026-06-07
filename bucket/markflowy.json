@@ -1,12 +1,12 @@
 {
-    "version": "0.80.1",
+    "version": "0.81.0",
     "description": "The cross platform markdown editor is lighter, smarter and purer.",
     "homepage": "https://www.markflowy.cc/",
     "license": "AGPL-3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/drl990114/MarkFlowy/releases/download/v0.80.1/MarkFlowy_v0.80.1_offline_installer_x64-setup.exe#/dl.7z",
-            "hash": "7260c4b0b2c9fe8d2867549e254f31f7fd7660f5a2ee2d2fcccb08e75d1a1fe7"
+            "url": "https://github.com/drl990114/MarkFlowy/releases/download/v0.81.0/MarkFlowy_v0.81.0_offline_installer_x64-setup.exe#/dl.7z",
+            "hash": "261c980c32ff90c818ea612569fb43d5a2f637a2fdb6ec680d06469272764a52"
         }
     },
     "pre_install": "Remove-Item \"$dir\\`$*\", \"$dir\\Uninst*\" -Recurse",
