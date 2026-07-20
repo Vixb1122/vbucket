@@ -1,5 +1,5 @@
 {
-    "version": "0.7.0",
+    "version": "0.8.1",
     "description": "Next-gen file explorer.",
     "homepage": "https://filepilot.tech/",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://filepilot.tech/download/v0.7.0#/FPilot.exe",
-            "hash": "07d106ca23adab9115af3d529b6fc4bb27dd831e0923103b655707e76326363e"
+            "url": "https://filepilot.tech/download/v0.8.1#/FPilot.exe",
+            "hash": "4234cabddbf7c9e66815119d1e51424e1ef6ddac1e5ce444aea3445a26e0761f"
         }
     },
     "post_install": [
