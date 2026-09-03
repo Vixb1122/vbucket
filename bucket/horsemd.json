@@ -1,0 +1,44 @@
+{
+    "version": "0.13.187",
+    "description": "A free Typora alternative, and then some — tabs + file-tree + WYSIWYG Markdown editor.",
+    "homepage": "https://horsemd.yangsir.net",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/BND-1/horseMD/releases/download/v0.13.187/HorseMD-Setup-0.13.187.exe#/dl.7z",
+            "hash": "e6a6ae2d7ad7a3e3d80b2136efb4c00136ae71f7ce5eafee9b869f49cc31c24b",
+            "pre_install": [
+                "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
+                "Remove-Item \"$dir\\`$*\", \"$dir\\Uninst*\" -Recurse"
+            ]
+        }
+    },
+    "installer": {
+        "script": [
+            "if (Test-Path \"$env:AppData\\horse\") {",
+            "    info '[Persistent AppData]: Moving user data...'",
+            "    ensure \"$persist_dir\\UserData\" | Out-Null",
+            "    Copy-Item \"$env:AppData\\horse\\*\" \"$persist_dir\\UserData\\\" -Recurse -Force -ErrorAction 'SilentlyContinue'",
+            "    Remove-Item \"$env:AppData\\horse\" -Recurse -Force -ErrorAction 'SilentlyContinue'",
+            "}"
+        ]
+    },
+    "shortcuts": [
+        [
+            "HorseMD.exe",
+            "HorseMD",
+            "--user-data-dir=\"$persist_dir\\UserData\""
+        ]
+    ],
+    "persist": "UserData",
+    "checkver": {
+        "github": "https://github.com/BND-1/horseMD"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/BND-1/horseMD/releases/download/v$version/HorseMD-Setup-$version.exe#/dl.7z"
+            }
+        }
+    }
+}
