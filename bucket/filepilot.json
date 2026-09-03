@@ -37,7 +37,7 @@
         ]
     ],
     "checkver": {
-        "url": "https://filepilot.tech/",
+        "url": "https://filepilot.tech/core.js",
         "regex": "Beta v([\\d.-]+)"
     },
     "autoupdate": {
