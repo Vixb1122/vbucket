@@ -37,8 +37,8 @@
         ]
     ],
     "checkver": {
-        "url": "https://filepilot.tech/core.js",
-        "regex": "Beta v([\\d.-]+)"
+        "url": "https://filepilot.tech/starlog",
+        "regex": "id=\"v([\\d.-]+)"
     },
     "autoupdate": {
         "architecture": {
