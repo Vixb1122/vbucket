@@ -1,0 +1,38 @@
+{
+    "version": "4.0.0-beta.2",
+    "description": "Redefining the open-source download manager",
+    "homepage": "https://rayburst.pages.dev/",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/AnInsomniacy/rayburst/releases/download/v4.0.0-beta.2/Rayburst_4.0.0-beta.2_x64-setup.exe#/dl.7z",
+            "hash": "ac7ecdab6df838ff81344ba1b6e26e62cba667a482840440d3bb90bff4f99003"
+        },
+        "arm64": {
+            "url": "https://github.com/AnInsomniacy/rayburst/releases/download/v4.0.0-beta.2/Rayburst_4.0.0-beta.2_arm64-setup.exe#/dl.7z",
+            "hash": "a3caa188de3f8d9178342fe69c5f98ec19da74495c915ef821b7b89ee64f0d60"
+        }
+    },
+    "pre_install": "Remove-Item -Path \"$dir\\`$*\" -Force -Recurse",
+    "shortcuts": [
+        [
+            "rayburst.exe",
+            "Rayburst"
+        ]
+    ],
+    "checkver": {
+        "url": "https://api.github.com/repos/AnInsomniacy/rayburst/releases",
+        "jsonpath": "$[*].tag_name",
+        "regex": "v([\\w.-]+)"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/AnInsomniacy/rayburst/releases/download/v$version/Rayburst_$version_x64-setup.exe#/dl.7z"
+            },
+            "arm64": {
+                "url": "https://github.com/AnInsomniacy/rayburst/releases/download/v$version/Rayburst_$version_arm64-setup.exe#/dl.7z"
+            }
+        }
+    }
+}
