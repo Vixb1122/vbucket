@@ -1,12 +1,12 @@
 {
-    "version": "0.3.0",
+    "version": "0.4.0",
     "description": "CitePix is ​​a high-performance screenshot, editing and mapping tool for Windows.",
     "homepage": "https://github.com/mosheng1/CitePix-feedback/",
     "license": "Unknown",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mosheng1/CitePix-feedback/releases/download/v0.3.0/CitePix-0.3.0-x64.zip",
-            "hash": "cb5c682af1e93844d82208a45d47213054812f780844b997d6e0b7cf44e4cd35"
+            "url": "https://github.com/mosheng1/CitePix-feedback/releases/download/v0.4.0/CitePix-0.4.0-x64.zip",
+            "hash": "d683a61e35c82cb95a94ad0c72832899d1ec03e9fd9b373aac897af5ba42d34d"
         }
     },
     "shortcuts": [
