@@ -8,16 +8,16 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.37/beta/a2ca1b61/QQ9.9.37.54395_x64.exe#/dl.7z",
-            "hash": "5CD7C13E36B391F88B2AD272FA870D74F476135B64244844EC0AD7AC7B411B48"
+            "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/c2c6fcad/QQ9.9.38.54985_x64.exe#/dl.7z",
+            "hash": "505515CA321D6CA003AB2F3FBAB1FD1F8AB2CCD9451D0507C9A29022A3F1DCE2"
         },
         "32bit": {
-            "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.37/beta/a2ca1b61/QQ9.9.37.54395_x86.exe#/dl.7z",
-            "hash": "7313318A45602E21BD293EE49D4780AF55F400AD31C7B76A7F8A6D4B0EB37A4F"
+            "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/c2c6fcad/QQ9.9.38.54985_x86.exe#/dl.7z",
+            "hash": "113239458F0CB2893E557CAC873CD0AB3D4424080CA9EE949937357A824F07CC"
         },
         "arm64": {
-            "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.37/beta/ae4551ce/QQ9.9.37.54395_arm64.exe#/dl.7z",
-            "hash": "7C9C5864E85B49C1626635529D2094048A130FE3E6973365FCBE6CCFC28D47C1"
+            "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/db9d228d/QQ9.9.38.54985_arm64.exe#/dl.7z",
+            "hash": "A7063D27ADB987CC27AFAC4F4C8B0124C28F79C859CCF55AFD2BC4066E85390F"
         }
     },
     "extract_dir": "Files",
