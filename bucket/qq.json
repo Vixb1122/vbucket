@@ -1,5 +1,5 @@
 {
-    "version": "9.9.33.260813.01",
+    "version": "9.9.37.54395",
     "description": "An instant messaging tool that gives you the best way to keep in touch with your friends and family.",
     "homepage": "https://im.qq.com",
     "license": {
@@ -8,16 +8,16 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.33/release/497e2f1f/QQ_9.9.33_260813_x64_01.exe#/dl.7z",
-            "hash": "b25c0d3ce9df764074a9118d0ded927e1b2d7ebf60e306112e8df18a040ec492"
+            "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.37/beta/a2ca1b61/QQ9.9.37.54395_x64.exe#/dl.7z",
+            "hash": "5CD7C13E36B391F88B2AD272FA870D74F476135B64244844EC0AD7AC7B411B48"
         },
         "32bit": {
-            "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.33/release/497e2f1f/QQ_9.9.33_260813_x86_01.exe#/dl.7z",
-            "hash": "fd7214c7a70a6e0eb46781e0d653d5c56b0d496d2f710b4d5c07939c40b73be6"
+            "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.37/beta/a2ca1b61/QQ9.9.37.54395_x86.exe#/dl.7z",
+            "hash": "7313318A45602E21BD293EE49D4780AF55F400AD31C7B76A7F8A6D4B0EB37A4F"
         },
         "arm64": {
-            "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.33/release/497e2f1f/QQ_9.9.33_260813_arm64_01.exe#/dl.7z",
-            "hash": "ee77d6d8bdfc4f4c9bf9c6d2521322ff410d2614a7e8ba005aaa9703fc9ef174"
+            "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.37/beta/ae4551ce/QQ9.9.37.54395_arm64.exe#/dl.7z",
+            "hash": "7C9C5864E85B49C1626635529D2094048A130FE3E6973365FCBE6CCFC28D47C1"
         }
     },
     "extract_dir": "Files",
@@ -39,23 +39,5 @@
             "QQ"
         ]
     ],
-    "persist": "UserData",
-    "checkver": {
-        "url": "https://im.qq.com/proxy/domain/cdn-go.cn/qq-web/im.qq.com_new/latest/rainbow/pcConfig.json",
-        "regex": "QQNT.*/(?<Path>.*)/QQ_(?<Version>[\\d.]+)_(?<Date>[\\d]+)_x86_(?<Patch>[\\d]+).exe",
-        "replace": "${Version}.${Date}.${Patch}"
-    },
-    "autoupdate": {
-        "architecture": {
-            "64bit": {
-                "url": "https://qqdl.gtimg.cn/qqfile/QQNT/$matchPath/QQ_$matchVersion_$matchDate_x64_$matchPatch.exe#/dl.7z"
-            },
-            "32bit": {
-                "url": "https://qqdl.gtimg.cn/qqfile/QQNT/$matchPath/QQ_$matchVersion_$matchDate_x86_$matchPatch.exe#/dl.7z"
-            },
-            "arm64": {
-                "url": "https://qqdl.gtimg.cn/qqfile/QQNT/$matchPath/QQ_$matchVersion_$matchDate_arm64_$matchPatch.exe#/dl.7z"
-            }
-        }
-    }
+    "persist": "UserData"
 }
