@@ -1,0 +1,31 @@
+{
+    "version": "5.7.3",
+    "description": "Pure Live Streaming: An app to view 34 live streaming platforms and online TV.",
+    "homepage": "https://github.com/wzgrx/PureLive",
+    "license": "AGPL-3.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/wzgrx/PureLive/releases/download/v5.7.3/PureLive-5.7.3-5149-windows-x64-portable.zip",
+            "hash": "79f9fb72b4853171bcc068a9736ab6812d4e90ad64d28dcd718a38812e4bdd17"
+        }
+    },
+    "shortcuts": [
+        [
+            "pure_live.exe",
+            "PureLive"
+        ]
+    ],
+    "persist": "UserData",
+    "checkver": {
+        "url": "https://api.github.com/repos/wzgrx/PureLive/releases/latest",
+        "jsonpath": "$.assets[*].browser_download_url",
+        "regex": "v([\\d.]+)/PureLive-[\\d.]+-(?<build>\\d+)-windows-x64-portable\\.zip"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/wzgrx/PureLive/releases/download/v$version/PureLive-$version-$matchBuild-windows-x64-portable.zip"
+            }
+        }
+    }
+}
