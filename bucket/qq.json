@@ -1,5 +1,5 @@
 {
-    "version": "9.9.37.54395",
+    "version": "9.9.38.55173",
     "description": "An instant messaging tool that gives you the best way to keep in touch with your friends and family.",
     "homepage": "https://im.qq.com",
     "license": {
@@ -8,16 +8,16 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/c2c6fcad/QQ9.9.38.54985_x64.exe#/dl.7z",
-            "hash": "505515CA321D6CA003AB2F3FBAB1FD1F8AB2CCD9451D0507C9A29022A3F1DCE2"
+            "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/8742bdc3/QQ9.9.38.55173_x64.exe#/dl.7z",
+            "hash": "210DA461038EED54D757084D74CC9BEE4A2F04CA4FBECAB91D332B0B3B627E45"
         },
         "32bit": {
-            "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/c2c6fcad/QQ9.9.38.54985_x86.exe#/dl.7z",
-            "hash": "113239458F0CB2893E557CAC873CD0AB3D4424080CA9EE949937357A824F07CC"
+            "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/8742bdc3/QQ9.9.38.55173_x86.exe#/dl.7z",
+            "hash": "72D7AAAC87BF143E57DF40DD050353C6D94CBA06172E789E88CE3938C63B1E60"
         },
         "arm64": {
-            "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/db9d228d/QQ9.9.38.54985_arm64.exe#/dl.7z",
-            "hash": "A7063D27ADB987CC27AFAC4F4C8B0124C28F79C859CCF55AFD2BC4066E85390F"
+            "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/8742bdc3/QQ9.9.38.55173_arm64.exe#/dl.7z",
+            "hash": "4B51DF0F3DC76A243E41EDA3D333FB29AA26C8AC105EAAA86D7F357290C60CE9"
         }
     },
     "extract_dir": "Files",
