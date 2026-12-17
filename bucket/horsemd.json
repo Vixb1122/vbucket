@@ -9,7 +9,7 @@
             "hash": "1d8a7c737f25d47e724497f0a85d36b12891b70857c19f2c345a21bad18a89d4",
             "pre_install": [
                 "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
-                "Remove-Item \"$dir\\`$*\", \"$dir\\Uninst*\" -Recurse"
+                "Remove-Item \"$dir\\`$*\", \"$dir\\Uninst*\" -Recurse -Force"
             ]
         }
     },
