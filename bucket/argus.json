@@ -1,0 +1,28 @@
+{
+    "version": "0.9.1",
+    "description": "A modern task manager for Windows",
+    "homepage": "https://argustask.com/",
+    "license": "AGPL-3.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Ray-lea/Argus/releases/download/v0.9.1/Argus_0.9.1_x64.exe#/Argus.exe",
+            "hash": "5a31d747612d70aaa94b4ea3822defb1ca948f0c1aa236446dc56589cd53d541"
+        }
+    },
+    "shortcuts": [
+        [
+            "Argus.exe",
+            "Argus"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/Ray-lea/Argus"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Ray-lea/Argus/releases/download/v$version/Argus_$version_x64.exe#/Argus.exe"
+            }
+        }
+    }
+}
