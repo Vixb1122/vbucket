@@ -21,8 +21,7 @@
         ]
     ],
     "env_set": {
-        "OMP_THEME_PATH": "$persist_dir\\themes",
-        "OMP_THEME_NAME": "$env:OMP_THEME_NAME"
+        "OMP_THEME_PATH": "$persist_dir\\themes"
     },
     "checkver": {
         "github": "https://github.com/JanDeDobbeleer/oh-my-posh"
@@ -41,13 +40,15 @@
         "   $env:OMP_THEME_NAME= Get-Content \"$persist_dir\\theme.ini\" -Raw",
         "} else {",
         "   \"$env:OMP_THEME_NAME\" | Set-Content \"$persist_dir\\theme.ini\" -NoNewLine",
-        "}"
+        "}",
+        "[Environment]::SetEnvironmentVariable('OMP_THEME_NAME', $env:OMP_THEME_NAME, 'User')"
     ],
     "uninstaller": {
         "script": [
             "if (!$purge) {",
             "   \"$env:OMP_THEME_NAME\" | Set-Content \"$persist_dir\\theme.ini\" -NoNewLine",
-            "}"
+            "}",
+            "[Environment]::SetEnvironmentVariable('OMP_THEME_NAME', $null, 'User')"
         ]
     },
     "notes": "Refer to 'https://ohmyposh.dev/docs/installation/prompt' for shell specific configurations.",
