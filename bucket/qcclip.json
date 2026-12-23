@@ -1,12 +1,12 @@
 {
-    "version": "1.0.0-beta.9",
+    "version": "1.0.0-beta.10",
     "description": "Efficient clipboard management tool with support for text, images, and file history",
     "homepage": "https://github.com/mosheng1/QcClip/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mosheng1/QcClip/releases/download/v1.0.0-beta.9/QcClip_1.0.0-beta.9_x64-portable.zip",
-            "hash": "19b6607b4814017b0ace7935ea512ec4f746949793fc4396b52b1bcf54054a54"
+            "url": "https://github.com/mosheng1/QcClip/releases/download/v1.0.0-beta.10/QcClip_1.0.0-beta.10_x64-portable.zip",
+            "hash": "3c5bbbd23bfce81feab3082dad5055d7967d74de0d0639cddae786b8622c5190"
         }
     },
     "extract_dir": "QcClip",
