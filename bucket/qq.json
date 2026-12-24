@@ -1,6 +1,6 @@
 {
-    "version": "9.9.38.55173",
-    "description": "An instant messaging tool that gives you the best way to keep in touch with your friends and family.",
+    "version": "9.9.38.261216",
+    "description": "An instant messaging software service developed by Tencent.",
     "homepage": "https://im.qq.com",
     "license": {
         "identifier": "Proprietary",
@@ -8,16 +8,16 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/8742bdc3/QQ9.9.38.55173_x64.exe#/dl.7z",
-            "hash": "210DA461038EED54D757084D74CC9BEE4A2F04CA4FBECAB91D332B0B3B627E45"
+            "url": "https://github.com/Vixb1122/qq-versions/releases/download/windows-nt-v9.9.38.261216/QQ_9.9.38.261216_x64.exe#/dl.7z",
+            "hash": "bc4d2872c1deddb0473869f789d6a214bfb44ca5c8a9f51864370e5196cebbc6"
         },
         "32bit": {
-            "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/8742bdc3/QQ9.9.38.55173_x86.exe#/dl.7z",
-            "hash": "72D7AAAC87BF143E57DF40DD050353C6D94CBA06172E789E88CE3938C63B1E60"
+            "url": "https://github.com/Vixb1122/qq-versions/releases/download/windows-nt-v9.9.38.261216/QQ_9.9.38.261216_x86.exe#/dl.7z",
+            "hash": "2c0d541661179582dbf0f595cab9fae099e4bbfac792060c1caacda367dd2b54"
         },
         "arm64": {
-            "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/8742bdc3/QQ9.9.38.55173_arm64.exe#/dl.7z",
-            "hash": "4B51DF0F3DC76A243E41EDA3D333FB29AA26C8AC105EAAA86D7F357290C60CE9"
+            "url": "https://github.com/Vixb1122/qq-versions/releases/download/windows-nt-v9.9.38.261216/QQ_9.9.38.261216_arm64.exe#/dl.7z",
+            "hash": "6a698273a312a42b07402ba7250115ae206745f5c7cc18a91dd4525a98a8cef4"
         }
     },
     "extract_dir": "Files",
@@ -39,5 +39,23 @@
             "QQ"
         ]
     ],
-    "persist": "UserData"
+    "persist": "UserData",
+    "checkver": {
+        "url": "https://api.github.com/repos/Vixb1122/qq-versions/releases",
+        "jsonpath": "$[*].tag_name",
+        "regex": "windows-nt-v([\\d.]+)"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Vixb1122/qq-versions/releases/download/windows-nt-v$version/QQ_$version_x64.exe#/dl.7z"
+            },
+            "32bit": {
+                "url": "https://github.com/Vixb1122/qq-versions/releases/download/windows-nt-v$version/QQ_$version_x86.exe#/dl.7z"
+            },
+            "arm64": {
+                "url": "https://github.com/Vixb1122/qq-versions/releases/download/windows-nt-v$version/QQ_$version_arm64.exe#/dl.7z"
+            }
+        }
+    }
 }
