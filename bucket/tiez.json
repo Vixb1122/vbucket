@@ -7,7 +7,6 @@
         "64bit": {
             "url": "https://github.com/jimuzhe/tiez-clipboard/releases/download/v1.0.0/TieZ_1.0.0_x64_portable.zip",
             "hash": "38f80e80df81e1c7b2e051b9c2248d9ae712373922262780a0d561f85c2f255c",
-            "extract_dir": "TieZ_1.0.0_x64_portable"
         }
     },
     "shortcuts": [
@@ -25,8 +24,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/jimuzhe/tiez-clipboard/releases/download/v$version/TieZ_$version_x64_portable.zip",
-                "extract_dir": "TieZ_$version_x64_portable"
+                "url": "https://github.com/jimuzhe/tiez-clipboard/releases/download/v$version/TieZ_$version_x64_portable.zip"
             }
         }
     }
