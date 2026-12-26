@@ -1,6 +1,6 @@
 param(
     # overwrite upstream param
-    [String]$upstream = "Vixb1122/vBuckets:master"
+    [String]$upstream = "Vixb1122/vBucket:master"
 )
 
 if(!$env:SCOOP_HOME) { $env:SCOOP_HOME = resolve-path (split-path (split-path (scoop which scoop))) }
