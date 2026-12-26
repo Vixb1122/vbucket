@@ -1,6 +1,6 @@
 param(
     # overwrite upstream param
-    [String]$Upstream = 'Vixb1122/vBucket:master'
+    [String]$Upstream = 'Vixb1122/vbucket:master'
 )
 
 if (!$env:SCOOP_HOME) { $env:SCOOP_HOME = Convert-Path (scoop prefix scoop) }
