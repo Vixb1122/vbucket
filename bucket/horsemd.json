@@ -1,12 +1,12 @@
 {
-    "version": "0.15.1",
+    "version": "0.15.2",
     "description": "A free Typora alternative, and then some — tabs + file-tree + WYSIWYG Markdown editor.",
     "homepage": "https://horsemd.yangsir.net",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/BND-1/horseMD/releases/download/v0.15.1/HorseMD-Setup-0.15.1.exe#/dl.7z",
-            "hash": "92fc959b0dec549113a895787110fa201df320500ed739d4dd52be8e75b50a4a",
+            "url": "https://github.com/BND-1/horseMD/releases/download/v0.15.2/HorseMD-Setup-0.15.2.exe#/dl.7z",
+            "hash": "29b84dbaa20f53d437c42e797ba3db5657ebce4053333b69668254b04f7270ec",
             "pre_install": [
                 "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
                 "Remove-Item \"$dir\\`$*\", \"$dir\\Uninst*\" -Recurse -Force"
